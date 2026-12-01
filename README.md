@@ -66,6 +66,7 @@ Production problems from commercial work, and how I fixed them.
 
 ### 🛠️ Open-source developer tools
 
+- [**iphone-mirror-use**](https://github.com/LeiZiKang/iphone-mirror-use) — fast, non-intrusive background macOS iPhone Mirroring & iOS-on-Mac automation for AI agents (MCP + CLI + Metal HUD + Experience Packs)
 - [**agent-memory**](https://github.com/LeiZiKang/agent-memory) — plain-file project memory + bloat linter shared by Claude Code and Codex
 - [**codex-delegate**](https://github.com/LeiZiKang/codex-delegate) — brief / build / review delegation workflow between Claude Code and local Codex CLI
 - [**clawd-usage-weather**](https://github.com/LeiZiKang/clawd-usage-weather) — TypeScript status-line extension with local usage forecasting
