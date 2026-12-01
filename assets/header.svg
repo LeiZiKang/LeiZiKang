@@ -40,7 +40,7 @@
 
   <g class="mono">
     <text x="40" y="86" clip-path="url(#c1)"><tspan class="prompt">~ $ </tspan><tspan class="cmd">whoami</tspan></text>
-    <text x="40" y="116" clip-path="url(#c2)" class="out">Levi Lei · iOS &amp; full-stack TypeScript · 5 Mac apps on the App Store</text>
+    <text x="40" y="116" clip-path="url(#c2)" class="out">Levi Lei · iOS &amp; full-stack TypeScript · Indie Developer</text>
     <text x="40" y="156" clip-path="url(#c3)"><tspan class="prompt">~ $ </tspan><tspan class="cmd">echo $MOTTO</tspan></text>
     <text x="40" y="198" clip-path="url(#c4)" class="big" fill="url(#motto)">Write the code. Change the world.</text>
     <rect class="cursor" x="642" y="174" width="15" height="30" fill="#e6edf3"/>
