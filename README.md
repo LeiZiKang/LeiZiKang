@@ -16,7 +16,7 @@
 
 ### 💼 Experience
 
-**Indie Developer** — macOS & Apple Ecosystem · `2026.06 – now`
+**Indie Developer** — macOS, iOS & watchOS · `2026.06 – now`
 
 **ESD Services Limited (Hong Kong)** — Mobile & Full-Stack Developer · `2024.12 – 2026.06`<br>
 <sub>Delivered banking & retail iOS apps (UIKit / Swift / OC interop), a pnpm/Turborepo e-commerce backend + Clean-Architecture push microservice (49× spike recovery), a React/dnd-kit drag-and-drop CMS form builder, and Next.js enterprise platforms.</sub>
@@ -29,13 +29,18 @@
 
 ### 🚀 Shipped Native Apps
 
-- [**Linger**](https://linger.levicraft.app/) — floating desktop lyrics with Metal aurora & XDR HDR <sub>(v1.0.4 · Swift 6 + Metal · notarized download)</sub>
-- [**SugarWatt**](https://sugarwatt.levicraft.app/) — cross-platform macOS / iOS / watchOS charger telemetry & control <sub>(iOS & watchOS v1.1 · macOS v2.0 in review)</sub>
-- [**Voltyn**](https://voltyn.pages.dev/en/) — Apple Silicon power & battery monitor <sub>(v2.1 · Mac App Store · WidgetKit + IOKit)</sub>
-- [**Glasswitch**](https://glasswitch.pages.dev/) — default browser switcher <sub>(Mac App Store · Liquid Glass + Sandbox)</sub>
-- [**CodexSessionViewer**](https://github.com/LeiZiKang/CodexSessionViewer) — native GUI for Codex / Claude Code logs <sub>(Mac App Store)</sub>
-- [**MindNotes**](https://apps.apple.com/app/id6819075811) — floating Markdown quick-capture <sub>(Mac App Store)</sub>
-- [**UTCTimeLooker**](https://github.com/LeiZiKang/UTCTimeLooker) — instant UTC timestamp converter <sub>(Mac App Store)</sub>
+<!-- APPS:START -->
+- [**Linger**](https://linger.levicraft.app/) — floating desktop lyrics with Metal aurora & XDR HDR <sub>(macOS · v1.0.4 · Swift 6 + Metal · notarized download)</sub>
+- [**SugarWatt**](https://sugarwatt.levicraft.app/) — smart charger telemetry & port control across Apple devices <sub>(iOS & watchOS v1.3 on [App Store](https://apps.apple.com/app/id6838418277) · macOS v2.0 in review)</sub>
+- [**Moontide**](https://apps.apple.com/app/id6813858427) — warm, privacy-first cycle companion with Live Activities & Apple Watch check-ins <sub>(iOS & watchOS v1.0 · [App Store](https://apps.apple.com/app/id6813858427) · HealthKit + Live Activities)</sub>
+- [**Voltyn**](https://voltyn.pages.dev/en/) — Apple Silicon power & battery monitor <sub>(macOS · v2.1 · [Mac App Store](https://apps.apple.com/app/id6804302267) · WidgetKit + IOKit)</sub>
+- [**Glasswitch**](https://glasswitch.pages.dev/) — default browser switcher <sub>(macOS · v1.1 · [Mac App Store](https://apps.apple.com/app/id6809678536) · Liquid Glass + Sandbox)</sub>
+- [**Codex Session Viewer**](https://github.com/LeiZiKang/CodexSessionViewer) — native GUI for local Codex / Claude Code logs <sub>(macOS · [Mac App Store](https://apps.apple.com/app/id6755619332) · MIT open source)</sub>
+- [**MindNotes – Quick Capture**](https://apps.apple.com/app/id6819075811) — floating Markdown quick-capture <sub>(macOS · [Mac App Store](https://apps.apple.com/app/id6819075811))</sub>
+- [**UTC Time Looker**](https://github.com/LeiZiKang/UTCTimeLooker) — instant UTC timestamp converter <sub>(macOS · [Mac App Store](https://apps.apple.com/app/id6755833650) · MIT open source)</sub>
+
+<sub>[All 8 apps across macOS, iOS & watchOS →](https://leizikang.github.io/portfolio/#apps)</sub>
+<!-- APPS:END -->
 
 </td>
 </tr>
@@ -66,10 +71,12 @@ Production problems from commercial work, and how I fixed them.
 
 ### 🛠️ Open-source developer tools
 
+<!-- OSS:START -->
 - [**iphone-mirror-use**](https://github.com/LeiZiKang/iphone-mirror-use) — fast, non-intrusive background macOS iPhone Mirroring & iOS-on-Mac automation for AI agents (MCP + CLI + Metal HUD + Experience Packs)
 - [**agent-memory**](https://github.com/LeiZiKang/agent-memory) — plain-file project memory + bloat linter shared by Claude Code and Codex
 - [**codex-delegate**](https://github.com/LeiZiKang/codex-delegate) — brief / build / review delegation workflow between Claude Code and local Codex CLI
 - [**clawd-usage-weather**](https://github.com/LeiZiKang/clawd-usage-weather) — TypeScript status-line extension with local usage forecasting
+<!-- OSS:END -->
 
 ### 🧰 Stack
 
