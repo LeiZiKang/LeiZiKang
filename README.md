@@ -10,9 +10,143 @@
 
 <br>
 
+### 🚀 Shipped Apps
+
+<!-- APPS:START -->
 <table>
-<tr>
-<td width="50%" valign="top">
+  <tr>
+    <td align="center" width="25%" valign="top">
+      <a href="https://linger.levicraft.app/" title="Linger — floating desktop lyrics with Metal aurora &amp; XDR HDR (macOS)">
+        <img src="https://leizikang.github.io/portfolio/assets/icons/linger.png" width="64" height="64" alt="Linger"><br>
+        <b>Linger</b>
+      </a><br>
+      <sub>macOS</sub>
+    </td>
+    <td align="center" width="25%" valign="top">
+      <a href="https://sugarwatt.levicraft.app/" title="SugarWatt — smart charger telemetry &amp; port control across Apple devices (iOS · watchOS · macOS)">
+        <img src="https://leizikang.github.io/portfolio/assets/icons/sugarwatt.png" width="64" height="64" alt="SugarWatt"><br>
+        <b>SugarWatt</b>
+      </a><br>
+      <sub>iOS · watchOS · macOS</sub>
+    </td>
+    <td align="center" width="25%" valign="top">
+      <a href="https://apps.apple.com/app/id6813858427" title="Moontide — warm, privacy-first cycle companion with Live Activities &amp; Apple Watch check-ins (iOS · watchOS)">
+        <img src="https://leizikang.github.io/portfolio/assets/icons/moontide.png" width="64" height="64" alt="Moontide"><br>
+        <b>Moontide</b>
+      </a><br>
+      <sub>iOS · watchOS</sub>
+    </td>
+    <td align="center" width="25%" valign="top">
+      <a href="https://voltyn.pages.dev/en/" title="Voltyn — Apple Silicon power &amp; battery monitor (macOS)">
+        <img src="https://leizikang.github.io/portfolio/assets/icons/voltyn.png" width="64" height="64" alt="Voltyn"><br>
+        <b>Voltyn</b>
+      </a><br>
+      <sub>macOS</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="25%" valign="top">
+      <a href="https://glasswitch.pages.dev/" title="Glasswitch — default browser switcher (macOS)">
+        <img src="https://leizikang.github.io/portfolio/assets/icons/glasswitch.png" width="64" height="64" alt="Glasswitch"><br>
+        <b>Glasswitch</b>
+      </a><br>
+      <sub>macOS</sub>
+    </td>
+    <td align="center" width="25%" valign="top">
+      <a href="https://github.com/LeiZiKang/CodexSessionViewer" title="Codex Session Viewer — native GUI for local Codex / Claude Code logs (macOS)">
+        <img src="https://leizikang.github.io/portfolio/assets/icons/codex-viewer.png" width="64" height="64" alt="Codex Session Viewer"><br>
+        <b>Codex Session Viewer</b>
+      </a><br>
+      <sub>macOS</sub>
+    </td>
+    <td align="center" width="25%" valign="top">
+      <a href="https://apps.apple.com/app/id6819075811" title="MindNotes – Quick Capture — floating Markdown quick-capture (macOS)">
+        <img src="https://leizikang.github.io/portfolio/assets/icons/mindnotes.png" width="64" height="64" alt="MindNotes – Quick Capture"><br>
+        <b>MindNotes</b>
+      </a><br>
+      <sub>macOS</sub>
+    </td>
+    <td align="center" width="25%" valign="top">
+      <a href="https://github.com/LeiZiKang/UTCTimeLooker" title="UTC Time Looker — instant UTC timestamp converter (macOS)">
+        <img src="https://leizikang.github.io/portfolio/assets/icons/utc-time-looker.png" width="64" height="64" alt="UTC Time Looker"><br>
+        <b>UTC Time Looker</b>
+      </a><br>
+      <sub>macOS</sub>
+    </td>
+  </tr>
+</table>
+
+<details>
+<summary>🖼️ Website &amp; App Previews — click to expand (or <a href="https://leizikang.github.io/portfolio/#apps">hover interactively on Portfolio ↗</a>)</summary>
+<br>
+<table>
+  <tr>
+    <td align="center" width="50%" valign="top">
+      <a href="https://linger.levicraft.app/">
+        <img src="https://leizikang.github.io/portfolio/assets/linger.jpg" width="100%" alt="Linger floating lyrics window"><br>
+        <b>Linger</b>
+      </a><br>
+      <sub>macOS · floating desktop lyrics with Metal aurora &amp; XDR HDR</sub>
+    </td>
+    <td align="center" width="50%" valign="top">
+      <a href="https://sugarwatt.levicraft.app/">
+        <img src="https://leizikang.github.io/portfolio/assets/sugarwatt.jpg" width="100%" alt="SugarWatt live telemetry dashboard"><br>
+        <b>SugarWatt</b>
+      </a><br>
+      <sub>iOS · watchOS · macOS · smart charger telemetry &amp; port control across Apple devices</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%" valign="top">
+      <a href="https://apps.apple.com/app/id6813858427">
+        <img src="https://leizikang.github.io/portfolio/assets/moontide.jpg" width="100%" alt="Moontide iPhone check-in, cycle insights, and Apple Watch screens"><br>
+        <b>Moontide</b>
+      </a><br>
+      <sub>iOS · watchOS · warm, privacy-first cycle companion with Live Activities &amp; Apple Watch check-ins</sub>
+    </td>
+    <td align="center" width="50%" valign="top">
+      <a href="https://voltyn.pages.dev/en/">
+        <img src="https://leizikang.github.io/portfolio/assets/voltyn.jpg" width="100%" alt="Voltyn screenshot from the Mac App Store"><br>
+        <b>Voltyn</b>
+      </a><br>
+      <sub>macOS · Apple Silicon power &amp; battery monitor</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%" valign="top">
+      <a href="https://glasswitch.pages.dev/">
+        <img src="https://leizikang.github.io/portfolio/assets/glasswitch.jpg" width="100%" alt="Glasswitch screenshot from the Mac App Store"><br>
+        <b>Glasswitch</b>
+      </a><br>
+      <sub>macOS · default browser switcher</sub>
+    </td>
+    <td align="center" width="50%" valign="top">
+      <a href="https://github.com/LeiZiKang/CodexSessionViewer">
+        <img src="https://leizikang.github.io/portfolio/assets/codex-viewer.jpg" width="100%" alt="Codex Session Viewer screenshot"><br>
+        <b>Codex Session Viewer</b>
+      </a><br>
+      <sub>macOS · native GUI for local Codex / Claude Code logs</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%" valign="top">
+      <a href="https://apps.apple.com/app/id6819075811">
+        <img src="https://leizikang.github.io/portfolio/assets/mindnotes.jpg" width="100%" alt="MindNotes screenshot from the Mac App Store"><br>
+        <b>MindNotes – Quick Capture</b>
+      </a><br>
+      <sub>macOS · floating Markdown quick-capture</sub>
+    </td>
+    <td align="center" width="50%" valign="top">
+      <a href="https://github.com/LeiZiKang/UTCTimeLooker">
+        <img src="https://leizikang.github.io/portfolio/assets/utc-time-looker.jpg" width="100%" alt="UTC Time Looker screenshot"><br>
+        <b>UTC Time Looker</b>
+      </a><br>
+      <sub>macOS · instant UTC timestamp converter</sub>
+    </td>
+  </tr>
+</table>
+</details>
+<!-- APPS:END -->
 
 ### 💼 Experience
 
@@ -23,28 +157,6 @@
 
 **Early iOS Roles, Shenzhen** · `2023.07 – 2024.10`<br>
 <sub>Health app client UI, wearable-device iOS SDK delivery, and a social video feed app.</sub>
-
-</td>
-<td width="50%" valign="top">
-
-### 🚀 Shipped Native Apps
-
-<!-- APPS:START -->
-- [**Linger**](https://linger.levicraft.app/) — floating desktop lyrics with Metal aurora & XDR HDR <sub>(macOS · v1.0.4 · Swift 6 + Metal · notarized download)</sub>
-- [**SugarWatt**](https://sugarwatt.levicraft.app/) — smart charger telemetry & port control across Apple devices <sub>(iOS & watchOS v1.3 on [App Store](https://apps.apple.com/app/id6838418277) · macOS v2.0 in review)</sub>
-- [**Moontide**](https://apps.apple.com/app/id6813858427) — warm, privacy-first cycle companion with Live Activities & Apple Watch check-ins <sub>(iOS & watchOS v1.0 · [App Store](https://apps.apple.com/app/id6813858427) · HealthKit + Live Activities)</sub>
-- [**Voltyn**](https://voltyn.pages.dev/en/) — Apple Silicon power & battery monitor <sub>(macOS · v2.1 · [Mac App Store](https://apps.apple.com/app/id6804302267) · WidgetKit + IOKit)</sub>
-- [**Glasswitch**](https://glasswitch.pages.dev/) — default browser switcher <sub>(macOS · v1.1 · [Mac App Store](https://apps.apple.com/app/id6809678536) · Liquid Glass + Sandbox)</sub>
-- [**Codex Session Viewer**](https://github.com/LeiZiKang/CodexSessionViewer) — native GUI for local Codex / Claude Code logs <sub>(macOS · [Mac App Store](https://apps.apple.com/app/id6755619332) · MIT open source)</sub>
-- [**MindNotes – Quick Capture**](https://apps.apple.com/app/id6819075811) — floating Markdown quick-capture <sub>(macOS · [Mac App Store](https://apps.apple.com/app/id6819075811))</sub>
-- [**UTC Time Looker**](https://github.com/LeiZiKang/UTCTimeLooker) — instant UTC timestamp converter <sub>(macOS · [Mac App Store](https://apps.apple.com/app/id6755833650) · MIT open source)</sub>
-
-<sub>[All 8 apps across macOS, iOS & watchOS →](https://leizikang.github.io/portfolio/#apps)</sub>
-<!-- APPS:END -->
-
-</td>
-</tr>
-</table>
 
 ### ✍️ Engineering write-ups
 
