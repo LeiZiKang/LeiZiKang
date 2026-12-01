@@ -29,8 +29,8 @@
 
 ### 🚀 Shipped Native Apps
 
-- [**Linger**](https://linger.levicraft.app/) — floating desktop lyrics with Metal aurora & XDR HDR <sub>(v1.0.2 · Swift 6 + Metal · notarized download)</sub>
-- [**Voltyn**](https://voltyn.pages.dev/en/) — Apple Silicon power & battery monitor <sub>(Mac App Store · WidgetKit + IOKit)</sub>
+- [**Linger**](https://linger.levicraft.app/) — floating desktop lyrics with Metal aurora & XDR HDR <sub>(v1.0.4 · Swift 6 + Metal · notarized download)</sub>
+- [**Voltyn**](https://voltyn.pages.dev/en/) — Apple Silicon power & battery monitor <sub>(v2.1 · Mac App Store · WidgetKit + IOKit)</sub>
 - [**Glasswitch**](https://glasswitch.pages.dev/) — default browser switcher <sub>(Mac App Store · Liquid Glass + Sandbox)</sub>
 - [**MindNotes**](https://apps.apple.com/app/id6819075811) — floating Markdown quick-capture <sub>(Mac App Store)</sub>
 - [**CodexSessionViewer**](https://github.com/LeiZiKang/CodexSessionViewer) — native GUI for Codex / Claude Code logs <sub>(Mac App Store)</sub>
@@ -44,6 +44,11 @@
 ### ✍️ Engineering write-ups
 
 Production problems from commercial work, and how I fixed them.
+
+**macOS & AI agent workflows**
+- [Treat Xcode Previews as UI unit tests when building Apple apps with AI agents](https://levi-blog.pages.dev/blog/xcode-preview-driven-ai-ui-en/) — turning `#Preview` into deterministic UI harnesses for coding agents
+- [Building Linger in Swift 6, Metal, and XDR HDR](https://levi-blog.pages.dev/blog/linger-macos-metal-hdr-lyrics-en/) — album-art shaders, EDR highlights, and ~2.6% playback overhead
+- [Turning my Mac into an Agent-Friendly Device: a 4-tier top-down permission pyramid](https://x.com/LeviLeiDev/article/2127661256270065925) — per-repo `status.json` SSOT + downward-only aggregation
 
 **Backend & infrastructure**
 - [A 49× traffic spike, 16.6% DB CPU, and an exhausted connection pool](https://levi-blog.pages.dev/blog/49x-traffic-spike-connection-pool-en/) — why an uncached maintenance check saturated Prisma's pool and the same-day cache + 503 fix
