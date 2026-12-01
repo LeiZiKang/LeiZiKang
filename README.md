@@ -30,12 +30,12 @@
 ### 🚀 Shipped Native Apps
 
 - [**Linger**](https://linger.levicraft.app/) — floating desktop lyrics with Metal aurora & XDR HDR <sub>(v1.0.4 · Swift 6 + Metal · notarized download)</sub>
+- [**SugarWatt**](https://sugarwatt.levicraft.app/) — cross-platform macOS / iOS / watchOS charger telemetry & control <sub>(iOS & watchOS v1.1 · macOS v2.0 in review)</sub>
 - [**Voltyn**](https://voltyn.pages.dev/en/) — Apple Silicon power & battery monitor <sub>(v2.1 · Mac App Store · WidgetKit + IOKit)</sub>
 - [**Glasswitch**](https://glasswitch.pages.dev/) — default browser switcher <sub>(Mac App Store · Liquid Glass + Sandbox)</sub>
-- [**MindNotes**](https://apps.apple.com/app/id6819075811) — floating Markdown quick-capture <sub>(Mac App Store)</sub>
 - [**CodexSessionViewer**](https://github.com/LeiZiKang/CodexSessionViewer) — native GUI for Codex / Claude Code logs <sub>(Mac App Store)</sub>
+- [**MindNotes**](https://apps.apple.com/app/id6819075811) — floating Markdown quick-capture <sub>(Mac App Store)</sub>
 - [**UTCTimeLooker**](https://github.com/LeiZiKang/UTCTimeLooker) — instant UTC timestamp converter <sub>(Mac App Store)</sub>
-- [**SugarWatt**](https://sugarwatt.levicraft.app/) — cross-platform macOS / iOS / watchOS charger telemetry & control <sub>(iOS & watchOS v1.1 · macOS v2.0 in review)</sub>
 
 </td>
 </tr>
