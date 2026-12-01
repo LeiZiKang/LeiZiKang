@@ -8,73 +8,23 @@
 
 </div>
 
-<br>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
+    <img src="assets/divider-dark.svg" width="100%" alt="">
+  </picture>
+</p>
 
 ### 🚀 Shipped Apps
 
 <!-- APPS:START -->
-<table>
-  <tr>
-    <td align="center" width="25%" valign="top">
-      <a href="https://linger.levicraft.app/" title="Linger — floating desktop lyrics with Metal aurora &amp; XDR HDR (macOS)">
-        <img src="https://leizikang.github.io/portfolio/assets/icons/linger.png" width="64" height="64" alt="Linger"><br>
-        <b>Linger</b>
-      </a><br>
-      <sub>macOS</sub>
-    </td>
-    <td align="center" width="25%" valign="top">
-      <a href="https://sugarwatt.levicraft.app/" title="SugarWatt — smart charger telemetry &amp; port control across Apple devices (iOS · watchOS · macOS)">
-        <img src="https://leizikang.github.io/portfolio/assets/icons/sugarwatt.png" width="64" height="64" alt="SugarWatt"><br>
-        <b>SugarWatt</b>
-      </a><br>
-      <sub>iOS · watchOS · macOS</sub>
-    </td>
-    <td align="center" width="25%" valign="top">
-      <a href="https://apps.apple.com/app/id6813858427" title="Moontide — warm, privacy-first cycle companion with Live Activities &amp; Apple Watch check-ins (iOS · watchOS)">
-        <img src="https://leizikang.github.io/portfolio/assets/icons/moontide.png" width="64" height="64" alt="Moontide"><br>
-        <b>Moontide</b>
-      </a><br>
-      <sub>iOS · watchOS</sub>
-    </td>
-    <td align="center" width="25%" valign="top">
-      <a href="https://voltyn.pages.dev/en/" title="Voltyn — Apple Silicon power &amp; battery monitor (macOS)">
-        <img src="https://leizikang.github.io/portfolio/assets/icons/voltyn.png" width="64" height="64" alt="Voltyn"><br>
-        <b>Voltyn</b>
-      </a><br>
-      <sub>macOS</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="25%" valign="top">
-      <a href="https://glasswitch.pages.dev/" title="Glasswitch — default browser switcher (macOS)">
-        <img src="https://leizikang.github.io/portfolio/assets/icons/glasswitch.png" width="64" height="64" alt="Glasswitch"><br>
-        <b>Glasswitch</b>
-      </a><br>
-      <sub>macOS</sub>
-    </td>
-    <td align="center" width="25%" valign="top">
-      <a href="https://github.com/LeiZiKang/CodexSessionViewer" title="Codex Session Viewer — native GUI for local Codex / Claude Code logs (macOS)">
-        <img src="https://leizikang.github.io/portfolio/assets/icons/codex-viewer.png" width="64" height="64" alt="Codex Session Viewer"><br>
-        <b>Codex Session Viewer</b>
-      </a><br>
-      <sub>macOS</sub>
-    </td>
-    <td align="center" width="25%" valign="top">
-      <a href="https://apps.apple.com/app/id6819075811" title="MindNotes – Quick Capture — floating Markdown quick-capture (macOS)">
-        <img src="https://leizikang.github.io/portfolio/assets/icons/mindnotes.png" width="64" height="64" alt="MindNotes – Quick Capture"><br>
-        <b>MindNotes</b>
-      </a><br>
-      <sub>macOS</sub>
-    </td>
-    <td align="center" width="25%" valign="top">
-      <a href="https://github.com/LeiZiKang/UTCTimeLooker" title="UTC Time Looker — instant UTC timestamp converter (macOS)">
-        <img src="https://leizikang.github.io/portfolio/assets/icons/utc-time-looker.png" width="64" height="64" alt="UTC Time Looker"><br>
-        <b>UTC Time Looker</b>
-      </a><br>
-      <sub>macOS</sub>
-    </td>
-  </tr>
-</table>
+<p align="center">
+<a href="https://linger.levicraft.app/" title="Linger — floating desktop lyrics with Metal aurora &amp; XDR HDR (macOS)"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/linger-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/linger-light.svg"><img src="assets/cards/linger-dark.svg" width="196" alt="Linger"></picture></a>&nbsp;&nbsp;<a href="https://sugarwatt.levicraft.app/" title="SugarWatt — smart charger telemetry &amp; port control across Apple devices (iOS · watchOS · macOS)"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/sugarwatt-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/sugarwatt-light.svg"><img src="assets/cards/sugarwatt-dark.svg" width="196" alt="SugarWatt"></picture></a>&nbsp;&nbsp;<a href="https://apps.apple.com/app/id6813858427" title="Moontide — warm, privacy-first cycle companion with Live Activities &amp; Apple Watch check-ins (iOS · watchOS)"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/moontide-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/moontide-light.svg"><img src="assets/cards/moontide-dark.svg" width="196" alt="Moontide"></picture></a>&nbsp;&nbsp;<a href="https://voltyn.pages.dev/en/" title="Voltyn — Apple Silicon power &amp; battery monitor (macOS)"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/voltyn-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/voltyn-light.svg"><img src="assets/cards/voltyn-dark.svg" width="196" alt="Voltyn"></picture></a>
+</p>
+<p align="center">
+<a href="https://glasswitch.pages.dev/" title="Glasswitch — default browser switcher (macOS)"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/glasswitch-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/glasswitch-light.svg"><img src="assets/cards/glasswitch-dark.svg" width="196" alt="Glasswitch"></picture></a>&nbsp;&nbsp;<a href="https://github.com/LeiZiKang/CodexSessionViewer" title="Codex Session Viewer — native GUI for local Codex / Claude Code logs (macOS)"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/codex-viewer-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/codex-viewer-light.svg"><img src="assets/cards/codex-viewer-dark.svg" width="196" alt="Codex Session Viewer"></picture></a>&nbsp;&nbsp;<a href="https://apps.apple.com/app/id6819075811" title="MindNotes – Quick Capture — floating Markdown quick-capture (macOS)"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/mindnotes-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/mindnotes-light.svg"><img src="assets/cards/mindnotes-dark.svg" width="196" alt="MindNotes – Quick Capture"></picture></a>&nbsp;&nbsp;<a href="https://github.com/LeiZiKang/UTCTimeLooker" title="UTC Time Looker — instant UTC timestamp converter (macOS)"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/utc-time-looker-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/utc-time-looker-light.svg"><img src="assets/cards/utc-time-looker-dark.svg" width="196" alt="UTC Time Looker"></picture></a>
+</p>
 
 <details>
 <summary>🖼️ Website &amp; App Previews — click to expand (or <a href="https://leizikang.github.io/portfolio/#apps">hover interactively on Portfolio ↗</a>)</summary>
@@ -83,14 +33,14 @@
   <tr>
     <td align="center" width="50%" valign="top">
       <a href="https://linger.levicraft.app/">
-        <img src="https://leizikang.github.io/portfolio/assets/linger.jpg" width="100%" alt="Linger floating lyrics window"><br>
+        <img src="https://raw.githubusercontent.com/LeiZiKang/portfolio/main/assets/linger.jpg" width="100%" alt="Linger floating lyrics window"><br>
         <b>Linger</b>
       </a><br>
       <sub>macOS · floating desktop lyrics with Metal aurora &amp; XDR HDR</sub>
     </td>
     <td align="center" width="50%" valign="top">
       <a href="https://sugarwatt.levicraft.app/">
-        <img src="https://leizikang.github.io/portfolio/assets/sugarwatt.jpg" width="100%" alt="SugarWatt live telemetry dashboard"><br>
+        <img src="https://raw.githubusercontent.com/LeiZiKang/portfolio/main/assets/sugarwatt.jpg" width="100%" alt="SugarWatt live telemetry dashboard"><br>
         <b>SugarWatt</b>
       </a><br>
       <sub>iOS · watchOS · macOS · smart charger telemetry &amp; port control across Apple devices</sub>
@@ -99,14 +49,14 @@
   <tr>
     <td align="center" width="50%" valign="top">
       <a href="https://apps.apple.com/app/id6813858427">
-        <img src="https://leizikang.github.io/portfolio/assets/moontide.jpg" width="100%" alt="Moontide iPhone check-in, cycle insights, and Apple Watch screens"><br>
+        <img src="https://raw.githubusercontent.com/LeiZiKang/portfolio/main/assets/moontide.jpg" width="100%" alt="Moontide iPhone check-in, cycle insights, and Apple Watch screens"><br>
         <b>Moontide</b>
       </a><br>
       <sub>iOS · watchOS · warm, privacy-first cycle companion with Live Activities &amp; Apple Watch check-ins</sub>
     </td>
     <td align="center" width="50%" valign="top">
       <a href="https://voltyn.pages.dev/en/">
-        <img src="https://leizikang.github.io/portfolio/assets/voltyn.jpg" width="100%" alt="Voltyn screenshot from the Mac App Store"><br>
+        <img src="https://raw.githubusercontent.com/LeiZiKang/portfolio/main/assets/voltyn.jpg" width="100%" alt="Voltyn screenshot from the Mac App Store"><br>
         <b>Voltyn</b>
       </a><br>
       <sub>macOS · Apple Silicon power &amp; battery monitor</sub>
@@ -115,14 +65,14 @@
   <tr>
     <td align="center" width="50%" valign="top">
       <a href="https://glasswitch.pages.dev/">
-        <img src="https://leizikang.github.io/portfolio/assets/glasswitch.jpg" width="100%" alt="Glasswitch screenshot from the Mac App Store"><br>
+        <img src="https://raw.githubusercontent.com/LeiZiKang/portfolio/main/assets/glasswitch.jpg" width="100%" alt="Glasswitch screenshot from the Mac App Store"><br>
         <b>Glasswitch</b>
       </a><br>
       <sub>macOS · default browser switcher</sub>
     </td>
     <td align="center" width="50%" valign="top">
       <a href="https://github.com/LeiZiKang/CodexSessionViewer">
-        <img src="https://leizikang.github.io/portfolio/assets/codex-viewer.jpg" width="100%" alt="Codex Session Viewer screenshot"><br>
+        <img src="https://raw.githubusercontent.com/LeiZiKang/portfolio/main/assets/codex-viewer.jpg" width="100%" alt="Codex Session Viewer screenshot"><br>
         <b>Codex Session Viewer</b>
       </a><br>
       <sub>macOS · native GUI for local Codex / Claude Code logs</sub>
@@ -131,14 +81,14 @@
   <tr>
     <td align="center" width="50%" valign="top">
       <a href="https://apps.apple.com/app/id6819075811">
-        <img src="https://leizikang.github.io/portfolio/assets/mindnotes.jpg" width="100%" alt="MindNotes screenshot from the Mac App Store"><br>
+        <img src="https://raw.githubusercontent.com/LeiZiKang/portfolio/main/assets/mindnotes.jpg" width="100%" alt="MindNotes screenshot from the Mac App Store"><br>
         <b>MindNotes – Quick Capture</b>
       </a><br>
       <sub>macOS · floating Markdown quick-capture</sub>
     </td>
     <td align="center" width="50%" valign="top">
       <a href="https://github.com/LeiZiKang/UTCTimeLooker">
-        <img src="https://leizikang.github.io/portfolio/assets/utc-time-looker.jpg" width="100%" alt="UTC Time Looker screenshot"><br>
+        <img src="https://raw.githubusercontent.com/LeiZiKang/portfolio/main/assets/utc-time-looker.jpg" width="100%" alt="UTC Time Looker screenshot"><br>
         <b>UTC Time Looker</b>
       </a><br>
       <sub>macOS · instant UTC timestamp converter</sub>
@@ -147,6 +97,14 @@
 </table>
 </details>
 <!-- APPS:END -->
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
+    <img src="assets/divider-dark.svg" width="100%" alt="">
+  </picture>
+</p>
 
 ### 💼 Experience
 
@@ -157,6 +115,14 @@
 
 **Early iOS Roles, Shenzhen** · `2023.07 – 2024.10`<br>
 <sub>Health app client UI, wearable-device iOS SDK delivery, and a social video feed app.</sub>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
+    <img src="assets/divider-dark.svg" width="100%" alt="">
+  </picture>
+</p>
 
 ### ✍️ Engineering write-ups
 
@@ -181,6 +147,14 @@ Production problems from commercial work, and how I fixed them.
 
 <sub>[All posts on the blog →](https://levi-blog.pages.dev/)</sub>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
+    <img src="assets/divider-dark.svg" width="100%" alt="">
+  </picture>
+</p>
+
 ### 🛠️ Open-source developer tools
 
 <!-- OSS:START -->
@@ -189,6 +163,14 @@ Production problems from commercial work, and how I fixed them.
 - [**codex-delegate**](https://github.com/LeiZiKang/codex-delegate) — brief / build / review delegation workflow between Claude Code and local Codex CLI
 - [**clawd-usage-weather**](https://github.com/LeiZiKang/clawd-usage-weather) — TypeScript status-line extension with local usage forecasting
 <!-- OSS:END -->
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
+    <img src="assets/divider-dark.svg" width="100%" alt="">
+  </picture>
+</p>
 
 ### 🧰 Stack
 
