@@ -35,7 +35,7 @@
 - [**MindNotes**](https://apps.apple.com/app/id6819075811) — floating Markdown quick-capture <sub>(Mac App Store)</sub>
 - [**CodexSessionViewer**](https://github.com/LeiZiKang/CodexSessionViewer) — native GUI for Codex / Claude Code logs <sub>(Mac App Store)</sub>
 - [**UTCTimeLooker**](https://github.com/LeiZiKang/UTCTimeLooker) — instant UTC timestamp converter <sub>(Mac App Store)</sub>
-- [**KangCharge**](https://github.com/LeiZiKang/KangCharge) — cross-platform macOS / iOS / watchOS charger controller over MCP
+- [**SugarWatt**](https://sugarwatt.levicraft.app/) — cross-platform macOS / iOS / watchOS charger telemetry & control <sub>(iOS & watchOS v1.1 · macOS v2.0 in review)</sub>
 
 </td>
 </tr>
