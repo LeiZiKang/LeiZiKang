@@ -155,6 +155,14 @@ Production problems from commercial work, and how I fixed them.
   </picture>
 </p>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
+    <img src="assets/divider-dark.svg" width="100%" alt="">
+  </picture>
+</p>
+
 ### 🛠️ Open-source developer tools
 
 <!-- OSS:START -->
