@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="812" height="108" viewBox="0 0 812 108" role="img" aria-label="Early iOS Roles">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#161b22"/>
+      <stop offset="100%" stop-color="#131820"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.75" y="0.75" width="810.5" height="106.5" rx="14" fill="url(#bg)" stroke="#30363d" stroke-width="1.2"/>
+  <rect x="1.5" y="16" width="3.5" height="76" rx="1.75" fill="#a371f7"/>
+  <text x="20" y="33" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif"><tspan font-size="15.5" font-weight="650" fill="#f0f6fc">Early iOS Roles</tspan><tspan font-size="13.5" font-weight="400" fill="#6e7681">  ·  </tspan><tspan font-size="13.5" font-weight="500" fill="#8b949e">Health, Wearables &amp; Social Video · Shenzhen</tspan></text>
+  <rect x="665" y="16" width="127" height="22" rx="11" fill="#21262d" stroke="#30363d" stroke-width="0.9"/>
+  <text x="728.5" y="30.4" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#c9d1d9">2023.07 – 2024.10</text>
+  <text x="20" y="57" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.2" fill="#8b949e">Built consumer health client UI, Bluetooth wearable-device iOS SDKs, and a short-form social video feed app.</text>
+  <rect x="20" y="72" width="117" height="22" rx="11" fill="rgba(163,113,247,0.16)" stroke="rgba(188,140,255,0.38)" stroke-width="0.9"/>
+  <text x="78.5" y="86.3" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.8" font-weight="500" fill="#d2a8ff">Commercial · iOS</text>
+  <rect x="145" y="72" width="99" height="22" rx="11" fill="#21262d" stroke="#30363d" stroke-width="0.9"/>
+  <text x="194.5" y="86.3" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.8" font-weight="500" fill="#c9d1d9">UIKit · Swift</text>
+  <rect x="252" y="72" width="117" height="22" rx="11" fill="#21262d" stroke="#30363d" stroke-width="0.9"/>
+  <text x="310.5" y="86.3" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.8" font-weight="500" fill="#c9d1d9">BLE Wearable SDK</text>
+  <rect x="377" y="72" width="123" height="22" rx="11" fill="#21262d" stroke="#30363d" stroke-width="0.9"/>
+  <text x="438.5" y="86.3" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.8" font-weight="500" fill="#c9d1d9">Social Video Feed</text>
+  <text x="792" y="86.3" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="500" fill="#6e7681">Details ↗</text>
+</svg>

@@ -72,13 +72,15 @@
 
 ### 💼 Experience
 
-**Indie Developer** — macOS, iOS & watchOS · `2026.06 – now`
-
-**ESD Services Limited (Hong Kong)** — Mobile & Full-Stack Developer · `2024.12 – 2026.06`<br>
-<sub>Delivered banking & retail iOS apps (UIKit / Swift / OC interop), a pnpm/Turborepo e-commerce backend + Clean-Architecture push microservice (49× spike recovery), a React/dnd-kit drag-and-drop CMS form builder, and Next.js enterprise platforms.</sub>
-
-**Early iOS Roles, Shenzhen** · `2023.07 – 2024.10`<br>
-<sub>Health app client UI, wearable-device iOS SDK delivery, and a social video feed app.</sub>
+<p align="center">
+<a href="https://leizikang.github.io/portfolio/#apps" title="Indie Developer · macOS, iOS &amp; watchOS (2026.06 – now)"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/exp-indie-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/exp-indie-light.svg"><img src="assets/cards/exp-indie-dark.svg" width="812" alt="Indie Developer"></picture></a>
+</p>
+<p align="center">
+<a href="https://leizikang.github.io/portfolio/#career" title="ESD Services Limited · Mobile &amp; Full-Stack Developer · Hong Kong Clients (2024.12 – 2026.06)"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/exp-esd-services-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/exp-esd-services-light.svg"><img src="assets/cards/exp-esd-services-dark.svg" width="812" alt="ESD Services Limited"></picture></a>
+</p>
+<p align="center">
+<a href="https://leizikang.github.io/portfolio/#career" title="Early iOS Roles · Health, Wearables &amp; Social Video · Shenzhen (2023.07 – 2024.10)"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/exp-early-ios-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/exp-early-ios-light.svg"><img src="assets/cards/exp-early-ios-dark.svg" width="812" alt="Early iOS Roles"></picture></a>
+</p>
 
 <p align="center">
   <picture>
