@@ -163,9 +163,18 @@ Production problems from commercial work, and how I fixed them.
   </picture>
 </p>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
+    <img src="assets/divider-dark.svg" width="100%" alt="">
+  </picture>
+</p>
+
 ### 🛠️ Open-source developer tools
 
 <!-- OSS:START -->
+- [**BuildBeacon**](https://github.com/LeiZiKang/BuildBeacon) — native macOS menu bar & Wallboard monitor for Xcode Cloud across all Apple projects, with agent-native CLI wakeup (`buildbeacon wait`) · [Live Demo](https://leizikang.github.io/BuildBeacon/)
 - [**iphone-mirror-use**](https://github.com/LeiZiKang/iphone-mirror-use) — fast, non-intrusive background macOS iPhone Mirroring & iOS-on-Mac automation for AI agents (MCP + CLI + Metal HUD + Experience Packs)
 - [**agent-memory**](https://github.com/LeiZiKang/agent-memory) — plain-file project memory + bloat linter shared by Claude Code and Codex
 - [**codex-delegate**](https://github.com/LeiZiKang/codex-delegate) — brief / build / review delegation workflow between Claude Code and local Codex CLI
