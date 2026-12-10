@@ -50,8 +50,8 @@
 ### 🚀 Shipped Apps
 
 <!-- APPS:START -->
-<details>
-<summary>8 shipped apps across macOS, iOS &amp; watchOS — click to expand (or <a href="https://leizikang.github.io/portfolio/#apps">browse on Portfolio ↗</a>)</summary>
+<details open>
+<summary>8 shipped apps across macOS, iOS &amp; watchOS — click to collapse (or <a href="https://leizikang.github.io/portfolio/#apps">browse on Portfolio ↗</a>)</summary>
 <br>
 <p align="center">
 <a href="https://linger.levicraft.app/" title="Linger — floating desktop lyrics with Metal aurora &amp; XDR HDR (macOS)"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/linger-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/linger-light.svg"><img src="assets/cards/linger-dark.svg" width="196" alt="Linger"></picture></a>&nbsp;&nbsp;<a href="https://sugarwatt.levicraft.app/" title="SugarWatt — smart charger telemetry &amp; port control across Apple devices (iOS · watchOS · macOS)"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/sugarwatt-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/sugarwatt-light.svg"><img src="assets/cards/sugarwatt-dark.svg" width="196" alt="SugarWatt"></picture></a>&nbsp;&nbsp;<a href="https://apps.apple.com/app/id6813858427" title="Moontide — warm, privacy-first cycle companion with Live Activities &amp; Apple Watch check-ins (iOS · watchOS)"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/moontide-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/moontide-light.svg"><img src="assets/cards/moontide-dark.svg" width="196" alt="Moontide"></picture></a>&nbsp;&nbsp;<a href="https://voltyn.pages.dev/en/" title="Voltyn — Apple Silicon power &amp; battery monitor (macOS)"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/voltyn-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/voltyn-light.svg"><img src="assets/cards/voltyn-dark.svg" width="196" alt="Voltyn"></picture></a>
