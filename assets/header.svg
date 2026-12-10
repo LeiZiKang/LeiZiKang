@@ -504,7 +504,7 @@
       <circle cx="112" cy="58" r="5.8" fill="#28c840"/>
       <circle cx="110.4" cy="56.4" r="1.4" fill="#ffffff" fill-opacity="0.32"/>
 
-      <text x="446" y="62" text-anchor="middle" class="mono" font-size="13" fill="#8ea4bd">levi@shanghai — zsh</text>
+      <text x="446" y="62" text-anchor="middle" class="mono" font-size="13" fill="#8ea4bd">levi@remote-utc8 — zsh</text>
 
       <!-- Subtle winter telemetry pill in top-right -->
       <rect x="760" y="48.5" width="90" height="20" rx="10" fill="#0f253a" fill-opacity="0.72" stroke="#7dd3fc" stroke-opacity="0.34" stroke-width="0.9"/>
