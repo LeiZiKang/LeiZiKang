@@ -1,48 +1,824 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="230" viewBox="0 0 860 230" role="img" aria-label="Levi Lei — iOS and full-stack TypeScript engineer. Write the code. Change the world.">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="276" viewBox="0 0 880 276" role="img" aria-label="Levi Lei · iOS &amp; full-stack TypeScript · Indie Developer. Write the code. Change the world. (Christmas Edition)">
   <defs>
-    <linearGradient id="motto" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#7cc4ff"/>
-      <stop offset="0.5" stop-color="#b48cff"/>
-      <stop offset="1" stop-color="#ff8ab8"/>
+    <!-- Deep winter-night terminal canvas -->
+    <linearGradient id="termBg" x1="0" y1="0" x2="0.18" y2="1">
+      <stop offset="0%" stop-color="#0b1320"/>
+      <stop offset="52%" stop-color="#0d1421"/>
+      <stop offset="100%" stop-color="#09101a"/>
+    </linearGradient>
+
+    <!-- Frosted metallic-ice terminal frame stroke -->
+    <linearGradient id="termBorder" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#bae6fd" stop-opacity="0.72"/>
+      <stop offset="30%" stop-color="#4b6b8f" stop-opacity="0.68"/>
+      <stop offset="72%" stop-color="#2c3e55" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#7dd3fc" stop-opacity="0.42"/>
+    </linearGradient>
+
+    <!-- Subtle winter aurora & warm fireplace corner ambient glows -->
+    <radialGradient id="auroraGlow" cx="78%" cy="16%" r="55%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.11"/>
+      <stop offset="55%" stop-color="#1e3a5f" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#09101a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="hearthGlow" cx="14%" cy="10%" r="42%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.09"/>
+      <stop offset="60%" stop-color="#dc2626" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#09101a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="frostCornerTL" cx="0%" cy="0%" r="100%">
+      <stop offset="0%" stop-color="#e0f2fe" stop-opacity="0.16"/>
+      <stop offset="45%" stop-color="#7dd3fc" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#7dd3fc" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="frostCornerBR" cx="100%" cy="100%" r="100%">
+      <stop offset="0%" stop-color="#bae6fd" stop-opacity="0.14"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Warm initial motto gradient (before freezing) -->
+    <linearGradient id="mottoWarm" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7cc4ff"/>
+      <stop offset="48%" stop-color="#b48cff"/>
+      <stop offset="100%" stop-color="#ff8ab8"/>
       <animate attributeName="x1" values="0;-1;0" dur="8s" repeatCount="indefinite"/>
       <animate attributeName="x2" values="1;2;1" dur="8s" repeatCount="indefinite"/>
     </linearGradient>
-    <clipPath id="c1"><rect class="t t1" x="40" y="66" height="30"/></clipPath>
-    <clipPath id="c2"><rect class="t t2" x="40" y="96" height="30"/></clipPath>
-    <clipPath id="c3"><rect class="t t3" x="40" y="136" height="30"/></clipPath>
-    <clipPath id="c4"><rect class="t t4" x="40" y="166" height="44"/></clipPath>
+
+    <!-- Glacial crystalline frozen motto gradient -->
+    <linearGradient id="mottoIce" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="22%" stop-color="#e0f7ff"/>
+      <stop offset="50%" stop-color="#8be4ff"/>
+      <stop offset="78%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+
+    <!-- Animated diagonal specular crystal glint across the frozen typography -->
+    <linearGradient id="iceSheenGrad" x1="-0.45" y1="0" x2="-0.05" y2="0.45" gradientUnits="objectBoundingBox">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="38%" stop-color="#e0f7ff" stop-opacity="0.25"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="62%" stop-color="#bae6fd" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+      <animate attributeName="x1" values="-0.45;1.25;1.25" keyTimes="0;0.36;1" dur="5.2s" begin="7.9s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="-0.05;1.65;1.65" keyTimes="0;0.36;1" dur="5.2s" begin="7.9s" repeatCount="indefinite"/>
+    </linearGradient>
+
+    <!-- Cold-mist halo behind frozen motto -->
+    <radialGradient id="iceHalo" cx="50%" cy="52%" r="54%">
+      <stop offset="0%" stop-color="#7dd3fc" stop-opacity="0.28"/>
+      <stop offset="52%" stop-color="#38bdf8" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Translucent faceted icicle gradient -->
+    <linearGradient id="icicleBody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f0f9ff" stop-opacity="0.96"/>
+      <stop offset="35%" stop-color="#bae6fd" stop-opacity="0.88"/>
+      <stop offset="75%" stop-color="#38bdf8" stop-opacity="0.64"/>
+      <stop offset="100%" stop-color="#e0f2fe" stop-opacity="0.32"/>
+    </linearGradient>
+
+    <!-- Freezing front mist beam -->
+    <linearGradient id="freezeBeam" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7dd3fc" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#e0f7ff" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Top snow ledge & bottom snowdrift gradients -->
+    <linearGradient id="snowCapGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="65%" stop-color="#dbeafe" stop-opacity="0.86"/>
+      <stop offset="100%" stop-color="#93c5fd" stop-opacity="0.58"/>
+    </linearGradient>
+    <linearGradient id="driftGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e0f2fe" stop-opacity="0.26"/>
+      <stop offset="55%" stop-color="#93c5fd" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#60a5fa" stop-opacity="0.08"/>
+    </linearGradient>
+
+    <!-- Soft bokeh snowflake dot -->
+    <radialGradient id="snowDot" cx="40%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="60%" stop-color="#e0f2fe" stop-opacity="0.78"/>
+      <stop offset="100%" stop-color="#bae6fd" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Velvet Santa Hat & Shearling Fur Gradients -->
+    <linearGradient id="hatVelvet" x1="0.15" y1="0.05" x2="0.85" y2="0.95">
+      <stop offset="0%" stop-color="#f87171"/>
+      <stop offset="24%" stop-color="#dc2626"/>
+      <stop offset="64%" stop-color="#b91c1c"/>
+      <stop offset="100%" stop-color="#6f0f19"/>
+    </linearGradient>
+    <linearGradient id="hatTailGrad" x1="0.8" y1="0.1" x2="0.1" y2="0.9">
+      <stop offset="0%" stop-color="#b91c1c"/>
+      <stop offset="55%" stop-color="#991b1b"/>
+      <stop offset="100%" stop-color="#5c0d16"/>
+    </linearGradient>
+    <linearGradient id="hatFoldHighlight" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fecaca" stop-opacity="0.65"/>
+      <stop offset="55%" stop-color="#ef4444" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#7f1d1d" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="furCuffGrad" x1="0.2" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="58%" stop-color="#f1f5f9"/>
+      <stop offset="100%" stop-color="#cbd5e1"/>
+    </linearGradient>
+    <radialGradient id="pomGrad" cx="38%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="62%" stop-color="#f1f5f9"/>
+      <stop offset="100%" stop-color="#b8c7d9"/>
+    </radialGradient>
+
+    <!-- Winter Pine Tree Gradients -->
+    <linearGradient id="pineGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1b4d3e"/>
+      <stop offset="55%" stop-color="#11352b"/>
+      <stop offset="100%" stop-color="#0a221c"/>
+    </linearGradient>
+    <radialGradient id="treeStarGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fef08a" stop-opacity="0.9"/>
+      <stop offset="45%" stop-color="#f59e0b" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Soft Filters -->
+    <filter id="iceGlow" x="-8%" y="-35%" width="116%" height="180%">
+      <feGaussianBlur stdDeviation="1.85" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="hatShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="2.8"/>
+    </filter>
+
+    <!-- Reusable 6-point crystal snowflake & 4-point frost diamond sparkle -->
+    <g id="snowflake6" stroke="#e0f7ff" stroke-width="0.95" stroke-linecap="round" fill="none" opacity="0.88">
+      <line x1="0" y1="-4.8" x2="0" y2="4.8"/>
+      <line x1="-4.16" y1="-2.4" x2="4.16" y2="2.4"/>
+      <line x1="-4.16" y1="2.4" x2="4.16" y2="-2.4"/>
+      <circle cx="0" cy="0" r="1.05" fill="#ffffff" stroke="none"/>
+    </g>
+    <g id="iceSparkle">
+      <path d="M0 -6.5 L1.35 -1.35 L6.5 0 L1.35 1.35 L0 6.5 L-1.35 1.35 L-6.5 0 L-1.35 -1.35 Z" fill="#ffffff"/>
+      <circle cx="0" cy="0" r="1.4" fill="#bae6fd"/>
+    </g>
+
+    <!-- Terminal Interior Clip -->
+    <clipPath id="termClip">
+      <rect x="25" y="35" width="842" height="230" rx="13.5"/>
+    </clipPath>
+
+    <!-- Typing Reveal Clips (SMIL width animate = rock-solid in Chrome, Safari & Firefox) -->
+    <clipPath id="c1">
+      <rect x="64" y="92" width="0" height="30">
+        <animate attributeName="width" from="0" to="140" begin="0.3s" dur="0.75s" fill="freeze"/>
+      </rect>
+    </clipPath>
+    <clipPath id="c2">
+      <rect x="64" y="122" width="0" height="30">
+        <animate attributeName="width" from="0" to="680" begin="1.25s" dur="0.6s" fill="freeze"/>
+      </rect>
+    </clipPath>
+    <clipPath id="c3">
+      <rect x="64" y="160" width="0" height="30">
+        <animate attributeName="width" from="0" to="190" begin="2.05s" dur="0.85s" fill="freeze"/>
+      </rect>
+    </clipPath>
+    <clipPath id="c4">
+      <rect x="64" y="190" width="0" height="46">
+        <animate attributeName="width" from="0" to="620" begin="3.05s" dur="1.55s" fill="freeze"/>
+      </rect>
+    </clipPath>
+
+    <!-- Left-to-right Glacial Freeze Wave Clip across the Motto (5.0s -> 7.8s) -->
+    <clipPath id="freezeClip">
+      <rect x="58" y="186" width="0" height="66">
+        <animate attributeName="width" from="0" to="625" begin="5.0s" dur="2.8s" fill="freeze" calcMode="spline" keySplines="0.22 0.61 0.36 1"/>
+      </rect>
+    </clipPath>
+
+    <!-- Top-rim snow crust gradient applied directly onto frozen motto glyph shapes -->
+    <linearGradient id="mottoFrostRim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.92"/>
+      <stop offset="32%" stop-color="#f0f9ff" stop-opacity="0.58"/>
+      <stop offset="56%" stop-color="#e0f7ff" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#e0f7ff" stop-opacity="0"/>
+    </linearGradient>
+
     <style>
       .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
       .prompt { fill: #6ee7a8; font-size: 16px; }
       .cmd { fill: #e6edf3; font-size: 16px; }
-      .out { fill: #9aa7b4; font-size: 16px; }
+      .out { fill: #a5b8cc; font-size: 16px; }
       .big { font-size: 30px; font-weight: 700; }
-      .t { width: 0; }
-      .t1 { animation: type1 0.9s steps(11) 0.4s forwards; }
-      .t2 { animation: type2 0.6s steps(30) 1.5s forwards; }
-      .t3 { animation: type3 1.0s steps(16) 2.4s forwards; }
-      .t4 { animation: type4 1.8s steps(33) 3.6s forwards; }
-      @keyframes type1 { to { width: 120px; } }
-      @keyframes type2 { to { width: 760px; } }
-      @keyframes type3 { to { width: 170px; } }
-      @keyframes type4 { to { width: 640px; } }
-      .cursor { opacity: 0; animation: show 0s 5.4s forwards, blink 1s steps(1) 5.4s infinite; }
-      @keyframes show { to { opacity: 1; } }
-      @keyframes blink { 50% { opacity: 0; } }
+
+      /* Terminal cursor: blinks warmly after typing, then freezes icy cyan */
+      .cursor-warm { opacity: 0; animation: curShow 0s 4.65s forwards, curBlink 1s steps(1) 4.65s infinite, curHide 0.35s ease 7.7s forwards; }
+      .cursor-ice  { opacity: 0; animation: curIceIn 0.45s ease 7.65s forwards, curIcePulse 2.4s ease-in-out 8.2s infinite; }
+      @keyframes curShow { to { opacity: 1; } }
+      @keyframes curBlink { 50% { opacity: 0; } }
+      @keyframes curHide { to { opacity: 0; } }
+      @keyframes curIceIn { to { opacity: 0.92; } }
+      @keyframes curIcePulse { 0%, 100% { opacity: 0.92; } 50% { opacity: 0.56; } }
+
+      /* Cold-mist frost halo behind motto */
+      .ice-halo { opacity: 0; animation: haloIn 2.2s ease-out 4.85s forwards, haloBreath 5.4s ease-in-out 7.2s infinite; }
+      @keyframes haloIn { to { opacity: 0.88; } }
+      @keyframes haloBreath { 0%, 100% { opacity: 0.72; } 50% { opacity: 0.96; } }
+
+      /* Travelling freeze-front frost beam (x=64 -> 668 during 5.0s -> 7.8s) */
+      .freeze-front { opacity: 0; animation: freezeSweep 2.8s cubic-bezier(0.22, 0.61, 0.36, 1) 5.0s forwards; }
+      @keyframes freezeSweep {
+        0%   { transform: translateX(0px); opacity: 0; }
+        8%   { opacity: 0.92; }
+        88%  { opacity: 0.85; }
+        100% { transform: translateX(610px); opacity: 0; }
+      }
+
+      /* Faceted icicles growing smoothly downward from local origin (0,0) */
+      .icicle-grow {
+        transform: scaleY(0);
+        transform-origin: 0px 0px;
+        opacity: 0;
+        animation-name: growIcicle;
+        animation-timing-function: cubic-bezier(0.2, 0.82, 0.28, 1);
+        animation-fill-mode: forwards;
+      }
+      @keyframes growIcicle {
+        0%   { transform: scaleY(0); opacity: 0; }
+        18%  { opacity: 0.96; }
+        100% { transform: scaleY(1); opacity: 1; }
+      }
+
+      /* Diamond frost sparkles around frozen motto */
+      .frost-star-enter {
+        opacity: 0;
+        transform: scale(0.2);
+        transform-origin: 0px 0px;
+        animation: starPop 0.55s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+      }
+      .frost-star-twinkle {
+        transform-origin: 0px 0px;
+        animation-name: starTwinkle;
+        animation-timing-function: ease-in-out;
+        animation-iteration-count: infinite;
+      }
+      @keyframes starPop {
+        0%   { opacity: 0; transform: scale(0.2) rotate(-25deg); }
+        65%  { opacity: 1; transform: scale(1.18) rotate(6deg); }
+        100% { opacity: 0.9; transform: scale(1) rotate(0deg); }
+      }
+      @keyframes starTwinkle {
+        0%, 100% { opacity: 0.92; transform: scale(1) rotate(0deg); }
+        50%      { opacity: 0.28; transform: scale(0.55) rotate(22deg); }
+      }
+
+      /* Multi-layer parallax snowfall */
+      .sf {
+        animation-timing-function: linear;
+        animation-iteration-count: infinite;
+      }
+      .sf-a { animation-name: fallA; }
+      .sf-b { animation-name: fallB; }
+      .sf-c { animation-name: fallC; }
+      .sf-near-a { animation-name: fallNearA; }
+      .sf-near-b { animation-name: fallNearB; }
+      @keyframes fallA {
+        0%   { transform: translate(0px, 0px); opacity: 0; }
+        8%   { opacity: 1; }
+        50%  { transform: translate(11px, 132px); }
+        90%  { opacity: 1; }
+        100% { transform: translate(-5px, 262px); opacity: 0; }
+      }
+      @keyframes fallB {
+        0%   { transform: translate(0px, 0px); opacity: 0; }
+        8%   { opacity: 1; }
+        50%  { transform: translate(-12px, 132px); }
+        90%  { opacity: 1; }
+        100% { transform: translate(7px, 262px); opacity: 0; }
+      }
+      @keyframes fallC {
+        0%   { transform: translate(0px, 0px); opacity: 0; }
+        8%   { opacity: 1; }
+        35%  { transform: translate(14px, 92px); }
+        70%  { transform: translate(-8px, 184px); }
+        90%  { opacity: 1; }
+        100% { transform: translate(8px, 262px); opacity: 0; }
+      }
+      @keyframes fallNearA {
+        0%   { transform: translate(0px, 0px) rotate(0deg); opacity: 0; }
+        10%  { opacity: 1; }
+        50%  { transform: translate(16px, 134px) rotate(90deg); }
+        88%  { opacity: 1; }
+        100% { transform: translate(-6px, 268px) rotate(180deg); opacity: 0; }
+      }
+      @keyframes fallNearB {
+        0%   { transform: translate(0px, 0px) rotate(0deg); opacity: 0; }
+        10%  { opacity: 1; }
+        50%  { transform: translate(-15px, 134px) rotate(-90deg); }
+        88%  { opacity: 1; }
+        100% { transform: translate(9px, 268px) rotate(-180deg); opacity: 0; }
+      }
+
+      /* Fairy lights gentle breathing */
+      .bulb-glow { animation-name: bulbGlow; animation-timing-function: ease-in-out; animation-iteration-count: infinite; }
+      .bulb-core { animation-name: bulbCore; animation-timing-function: ease-in-out; animation-iteration-count: infinite; }
+      @keyframes bulbGlow {
+        0%, 100% { opacity: 0.24; }
+        50%      { opacity: 0.08; }
+      }
+      @keyframes bulbCore {
+        0%, 100% { opacity: 0.96; }
+        50%      { opacity: 0.56; }
+      }
+
+      /* Santa hat tip and pom-pom gentle breeze sway */
+      .hat-breeze {
+        transform-origin: 0px 0px;
+        animation: hatSway 4.8s ease-in-out infinite;
+      }
+      @keyframes hatSway {
+        0%, 100% { transform: rotate(0deg); }
+        50%      { transform: rotate(-4.5deg); }
+      }
+
+      /* Mini pine tree star and ornament shimmer */
+      .tree-star { animation: starPulse 3.2s ease-in-out infinite; }
+      @keyframes starPulse {
+        0%, 100% { opacity: 0.98; }
+        50%      { opacity: 0.58; }
+      }
     </style>
   </defs>
 
-  <rect x="0.5" y="0.5" width="859" height="229" rx="14" fill="#0d1117" stroke="#30363d"/>
-  <circle cx="26" cy="24" r="6" fill="#ff5f57"/>
-  <circle cx="46" cy="24" r="6" fill="#febc2e"/>
-  <circle cx="66" cy="24" r="6" fill="#28c840"/>
-  <text x="430" y="29" text-anchor="middle" class="mono" font-size="13" fill="#6e7681">levi@shanghai — zsh</text>
+  <!-- Terminal Window Base -->
+  <rect x="24" y="34" width="844" height="232" rx="14" fill="url(#termBg)" stroke="url(#termBorder)" stroke-width="1.35"/>
 
-  <g class="mono">
-    <text x="40" y="86" clip-path="url(#c1)"><tspan class="prompt">~ $ </tspan><tspan class="cmd">whoami</tspan></text>
-    <text x="40" y="116" clip-path="url(#c2)" class="out">Levi Lei · iOS &amp; full-stack TypeScript · Indie Developer</text>
-    <text x="40" y="156" clip-path="url(#c3)"><tspan class="prompt">~ $ </tspan><tspan class="cmd">echo $MOTTO</tspan></text>
-    <text x="40" y="198" clip-path="url(#c4)" class="big" fill="url(#motto)">Write the code. Change the world.</text>
-    <rect class="cursor" x="642" y="174" width="15" height="30" fill="#e6edf3"/>
+  <!-- Terminal Interior Content (clipped cleanly to rounded terminal frame) -->
+  <g clip-path="url(#termClip)">
+    <!-- Ambient winter aurora & cozy hearth glow -->
+    <rect x="24" y="34" width="844" height="232" fill="url(#auroraGlow)"/>
+    <rect x="24" y="34" width="844" height="232" fill="url(#hearthGlow)"/>
+    <rect x="24" y="34" width="210" height="110" fill="url(#frostCornerTL)"/>
+    <rect x="658" y="156" width="210" height="110" fill="url(#frostCornerBR)"/>
+
+    <!-- Far parallax snow layer (behind text) -->
+    <g>
+      <g transform="translate(62, 24)"><circle class="sf sf-a" r="1.49" fill="#e0f2fe" fill-opacity="0.32" style="animation-duration:12.33s;animation-delay:-8.21s"/></g>
+      <g transform="translate(120, 24)"><circle class="sf sf-b" r="1.46" fill="#e0f2fe" fill-opacity="0.38" style="animation-duration:15.70s;animation-delay:-4.02s"/></g>
+      <g transform="translate(156, 24)"><circle class="sf sf-a" r="1.17" fill="#e0f2fe" fill-opacity="0.33" style="animation-duration:15.76s;animation-delay:-12.55s"/></g>
+      <g transform="translate(223, 24)"><circle class="sf sf-b" r="1.48" fill="#e0f2fe" fill-opacity="0.39" style="animation-duration:12.60s;animation-delay:-4.21s"/></g>
+      <g transform="translate(264, 24)"><circle class="sf sf-a" r="1.21" fill="#e0f2fe" fill-opacity="0.42" style="animation-duration:14.99s;animation-delay:-12.33s"/></g>
+      <g transform="translate(305, 24)"><circle class="sf sf-b" r="1.11" fill="#e0f2fe" fill-opacity="0.39" style="animation-duration:13.19s;animation-delay:-13.19s"/></g>
+      <g transform="translate(366, 24)"><circle class="sf sf-a" r="1.08" fill="#e0f2fe" fill-opacity="0.41" style="animation-duration:11.79s;animation-delay:-4.20s"/></g>
+      <g transform="translate(426, 24)"><circle class="sf sf-b" r="1.68" fill="#e0f2fe" fill-opacity="0.46" style="animation-duration:14.69s;animation-delay:-8.13s"/></g>
+      <g transform="translate(483, 24)"><circle class="sf sf-a" r="1.31" fill="#e0f2fe" fill-opacity="0.34" style="animation-duration:11.89s;animation-delay:-7.73s"/></g>
+      <g transform="translate(513, 24)"><circle class="sf sf-b" r="1.16" fill="#e0f2fe" fill-opacity="0.35" style="animation-duration:12.15s;animation-delay:-12.73s"/></g>
+      <g transform="translate(588, 24)"><circle class="sf sf-a" r="1.29" fill="#e0f2fe" fill-opacity="0.40" style="animation-duration:14.33s;animation-delay:-3.34s"/></g>
+      <g transform="translate(613, 24)"><circle class="sf sf-b" r="1.66" fill="#e0f2fe" fill-opacity="0.31" style="animation-duration:13.62s;animation-delay:-4.34s"/></g>
+      <g transform="translate(682, 24)"><circle class="sf sf-a" r="1.11" fill="#e0f2fe" fill-opacity="0.47" style="animation-duration:13.19s;animation-delay:-8.78s"/></g>
+      <g transform="translate(740, 24)"><circle class="sf sf-b" r="1.41" fill="#e0f2fe" fill-opacity="0.48" style="animation-duration:14.06s;animation-delay:-1.95s"/></g>
+      <g transform="translate(768, 24)"><circle class="sf sf-a" r="1.24" fill="#e0f2fe" fill-opacity="0.40" style="animation-duration:13.97s;animation-delay:-7.58s"/></g>
+      <g transform="translate(833, 24)"><circle class="sf sf-b" r="1.34" fill="#e0f2fe" fill-opacity="0.31" style="animation-duration:15.05s;animation-delay:-9.62s"/></g>
+    </g>
+
+    <!-- Subtle Christmas fairy lights draped along the inner top bezel -->
+    <g>
+    <path d="M126 35 Q214 48 334 35" fill="none" stroke="#26384d" stroke-width="1.05" stroke-opacity="0.8"/>
+    <path d="M558 35 Q676 48 766 39 Q818 46 862 36" fill="none" stroke="#26384d" stroke-width="1.05" stroke-opacity="0.8"/>
+      <g transform="translate(152, 41.5)">
+        <rect x="-1.2" y="-3.2" width="2.4" height="2.4" rx="0.5" fill="#334155"/>
+        <circle class="bulb-glow" cy="1.8" r="8.5" fill="#f59e0b" style="animation-duration:2.8s;animation-delay:0.0s"/>
+        <ellipse class="bulb-core" cy="1.8" rx="2.3" ry="3.2" fill="#ffd166" style="animation-duration:2.8s;animation-delay:0.0s"/>
+        <circle cx="-0.6" cy="0.8" r="0.7" fill="#ffffff" fill-opacity="0.85"/>
+      </g>
+      <g transform="translate(204, 43.2)">
+        <rect x="-1.2" y="-3.2" width="2.4" height="2.4" rx="0.5" fill="#334155"/>
+        <circle class="bulb-glow" cy="1.8" r="8.5" fill="#ef4444" style="animation-duration:3.3s;animation-delay:-0.7s"/>
+        <ellipse class="bulb-core" cy="1.8" rx="2.3" ry="3.2" fill="#ff6b6b" style="animation-duration:3.3s;animation-delay:-0.7s"/>
+        <circle cx="-0.6" cy="0.8" r="0.7" fill="#ffffff" fill-opacity="0.85"/>
+      </g>
+      <g transform="translate(256, 41.8)">
+        <rect x="-1.2" y="-3.2" width="2.4" height="2.4" rx="0.5" fill="#334155"/>
+        <circle class="bulb-glow" cy="1.8" r="8.5" fill="#38bdf8" style="animation-duration:2.9s;animation-delay:-1.5s"/>
+        <ellipse class="bulb-core" cy="1.8" rx="2.3" ry="3.2" fill="#7dd3fc" style="animation-duration:2.9s;animation-delay:-1.5s"/>
+        <circle cx="-0.6" cy="0.8" r="0.7" fill="#ffffff" fill-opacity="0.85"/>
+      </g>
+      <g transform="translate(308, 39.8)">
+        <rect x="-1.2" y="-3.2" width="2.4" height="2.4" rx="0.5" fill="#334155"/>
+        <circle class="bulb-glow" cy="1.8" r="8.5" fill="#10b981" style="animation-duration:3.6s;animation-delay:-2.1s"/>
+        <ellipse class="bulb-core" cy="1.8" rx="2.3" ry="3.2" fill="#6ee7b7" style="animation-duration:3.6s;animation-delay:-2.1s"/>
+        <circle cx="-0.6" cy="0.8" r="0.7" fill="#ffffff" fill-opacity="0.85"/>
+      </g>
+      <g transform="translate(582, 39.8)">
+        <rect x="-1.2" y="-3.2" width="2.4" height="2.4" rx="0.5" fill="#334155"/>
+        <circle class="bulb-glow" cy="1.8" r="8.5" fill="#f59e0b" style="animation-duration:3.1s;animation-delay:-0.4s"/>
+        <ellipse class="bulb-core" cy="1.8" rx="2.3" ry="3.2" fill="#ffd166" style="animation-duration:3.1s;animation-delay:-0.4s"/>
+        <circle cx="-0.6" cy="0.8" r="0.7" fill="#ffffff" fill-opacity="0.85"/>
+      </g>
+      <g transform="translate(634, 41.8)">
+        <rect x="-1.2" y="-3.2" width="2.4" height="2.4" rx="0.5" fill="#334155"/>
+        <circle class="bulb-glow" cy="1.8" r="8.5" fill="#ef4444" style="animation-duration:2.7s;animation-delay:-1.8s"/>
+        <ellipse class="bulb-core" cy="1.8" rx="2.3" ry="3.2" fill="#ff6b6b" style="animation-duration:2.7s;animation-delay:-1.8s"/>
+        <circle cx="-0.6" cy="0.8" r="0.7" fill="#ffffff" fill-opacity="0.85"/>
+      </g>
+      <g transform="translate(686, 43.2)">
+        <rect x="-1.2" y="-3.2" width="2.4" height="2.4" rx="0.5" fill="#334155"/>
+        <circle class="bulb-glow" cy="1.8" r="8.5" fill="#38bdf8" style="animation-duration:3.5s;animation-delay:-0.9s"/>
+        <ellipse class="bulb-core" cy="1.8" rx="2.3" ry="3.2" fill="#7dd3fc" style="animation-duration:3.5s;animation-delay:-0.9s"/>
+        <circle cx="-0.6" cy="0.8" r="0.7" fill="#ffffff" fill-opacity="0.85"/>
+      </g>
+      <g transform="translate(738, 41.8)">
+        <rect x="-1.2" y="-3.2" width="2.4" height="2.4" rx="0.5" fill="#334155"/>
+        <circle class="bulb-glow" cy="1.8" r="8.5" fill="#10b981" style="animation-duration:3.0s;animation-delay:-2.4s"/>
+        <ellipse class="bulb-core" cy="1.8" rx="2.3" ry="3.2" fill="#6ee7b7" style="animation-duration:3.0s;animation-delay:-2.4s"/>
+        <circle cx="-0.6" cy="0.8" r="0.7" fill="#ffffff" fill-opacity="0.85"/>
+      </g>
+      <g transform="translate(790, 40.4)">
+        <rect x="-1.2" y="-3.2" width="2.4" height="2.4" rx="0.5" fill="#334155"/>
+        <circle class="bulb-glow" cy="1.8" r="8.5" fill="#f59e0b" style="animation-duration:3.4s;animation-delay:-1.1s"/>
+        <ellipse class="bulb-core" cy="1.8" rx="2.3" ry="3.2" fill="#ffd166" style="animation-duration:3.4s;animation-delay:-1.1s"/>
+        <circle cx="-0.6" cy="0.8" r="0.7" fill="#ffffff" fill-opacity="0.85"/>
+      </g>
+      <g transform="translate(840, 42)">
+        <rect x="-1.2" y="-3.2" width="2.4" height="2.4" rx="0.5" fill="#334155"/>
+        <circle class="bulb-glow" cy="1.8" r="8.5" fill="#ef4444" style="animation-duration:2.9s;animation-delay:-0.3s"/>
+        <ellipse class="bulb-core" cy="1.8" rx="2.3" ry="3.2" fill="#ff6b6b" style="animation-duration:2.9s;animation-delay:-0.3s"/>
+        <circle cx="-0.6" cy="0.8" r="0.7" fill="#ffffff" fill-opacity="0.85"/>
+      </g>
+    </g>
+
+    <!-- Subtle frost-dusted top inner glass rim -->
+    <path d="M24 35 H868 V40 Q760 44 650 38 Q520 43 400 38 Q260 44 120 38 Q70 42 24 39 Z" fill="#e0f2fe" fill-opacity="0.06"/>
+
+    <!-- Minimalist winter pine tree & moonlit snowdrift in open bottom-right space -->
+    <g>
+      <!-- Soft snowbank along bottom edge -->
+      <path d="M24 256 Q160 249 308 254 Q475 260 638 252 Q760 244 868 251 L868 266 L24 266 Z" fill="url(#driftGrad)"/>
+      <path d="M580 266 Q700 250 806 248 Q842 248 868 253 L868 266 Z" fill="#dbeafe" fill-opacity="0.16"/>
+
+      <!-- Cozy minimalist botanical pine tree (x=766..844, y=144..258) -->
+      <g transform="translate(806, 148)">
+        <!-- Trunk -->
+        <rect x="-4.5" y="95" width="9" height="14" rx="2" fill="#4a3222"/>
+        <!-- Lower bough -->
+        <path d="M0 44 L-36 96 Q0 101 36 96 Z" fill="url(#pineGrad)" stroke="#236451" stroke-opacity="0.45" stroke-width="0.9"/>
+        <path d="M-28 84 Q-12 88 0 84 Q14 88 28 84 L35 95 Q16 98 0 95 Q-16 98 -35 95 Z" fill="#e0f2fe" fill-opacity="0.22"/>
+        <!-- Mid bough -->
+        <path d="M0 20 L-29 66 Q0 71 29 66 Z" fill="url(#pineGrad)" stroke="#2b7a62" stroke-opacity="0.48" stroke-width="0.9"/>
+        <path d="M-21 55 Q-8 59 0 56 Q10 59 22 55 L28 65 Q12 68 0 65 Q-12 68 -28 65 Z" fill="#e0f2fe" fill-opacity="0.28"/>
+        <!-- Top bough -->
+        <path d="M0 0 L-20 38 Q0 42 20 38 Z" fill="url(#pineGrad)" stroke="#349477" stroke-opacity="0.52" stroke-width="0.9"/>
+        <path d="M-12 25 Q-4 28 0 26 Q5 28 12 25 L19 37 Q8 39 0 37 Q-8 39 -19 37 Z" fill="#f0f9ff" fill-opacity="0.34"/>
+        <!-- Warm twinkling ornaments -->
+        <circle class="bulb-glow" cx="-10" cy="48" r="6" fill="#f59e0b" style="animation-duration:2.9s;animation-delay:-0.5s"/>
+        <circle cx="-10" cy="48" r="2.1" fill="#ffd166"/>
+        <circle class="bulb-glow" cx="12" cy="56" r="6" fill="#ef4444" style="animation-duration:3.4s;animation-delay:-1.2s"/>
+        <circle cx="12" cy="56" r="2.1" fill="#ff6b6b"/>
+        <circle class="bulb-glow" cx="-16" cy="78" r="6" fill="#38bdf8" style="animation-duration:3.1s;animation-delay:-1.9s"/>
+        <circle cx="-16" cy="78" r="2.1" fill="#7dd3fc"/>
+        <circle class="bulb-glow" cx="4" cy="74" r="6" fill="#f59e0b" style="animation-duration:2.7s;animation-delay:-0.8s"/>
+        <circle cx="4" cy="74" r="2.1" fill="#fde047"/>
+        <circle class="bulb-glow" cx="20" cy="84" r="6" fill="#ef4444" style="animation-duration:3.5s;animation-delay:-2.1s"/>
+        <circle cx="20" cy="84" r="2.1" fill="#ff6b6b"/>
+        <!-- Glowing golden tree topper star -->
+        <circle class="tree-star" cx="0" cy="-2" r="11" fill="url(#treeStarGlow)"/>
+        <path class="tree-star" d="M0 -8.5 L1.8 -3.4 L7 -2.8 L2.9 0.6 L4.1 5.6 L0 2.9 L-4.1 5.6 L-2.9 0.6 L-7 -2.8 L-1.8 -3.4 Z" fill="#fef08a"/>
+      </g>
+    </g>
+
+    <!-- Titlebar traffic lights & title -->
+    <g>
+      <circle cx="72" cy="58" r="5.8" fill="#ff5f57"/>
+      <circle cx="70.4" cy="56.4" r="1.4" fill="#ffffff" fill-opacity="0.32"/>
+      <circle cx="92" cy="58" r="5.8" fill="#febc2e"/>
+      <circle cx="90.4" cy="56.4" r="1.4" fill="#ffffff" fill-opacity="0.32"/>
+      <circle cx="112" cy="58" r="5.8" fill="#28c840"/>
+      <circle cx="110.4" cy="56.4" r="1.4" fill="#ffffff" fill-opacity="0.32"/>
+
+      <text x="446" y="62" text-anchor="middle" class="mono" font-size="13" fill="#8ea4bd">levi@shanghai — zsh</text>
+
+      <!-- Subtle winter telemetry pill in top-right -->
+      <rect x="760" y="48.5" width="90" height="20" rx="10" fill="#0f253a" fill-opacity="0.72" stroke="#7dd3fc" stroke-opacity="0.34" stroke-width="0.9"/>
+      <text x="805" y="62" text-anchor="middle" class="mono" font-size="10.5" fill="#bae6fd">❄ DEC · -2°C</text>
+    </g>
+
+    <!-- Mid parallax snow layer -->
+    <g>
+      <g transform="translate(75, 20)"><circle class="sf sf-c" r="2.46" fill="url(#snowDot)" fill-opacity="0.64" style="animation-duration:10.09s;animation-delay:-5.43s"/></g>
+      <g transform="translate(150, 20)"><circle class="sf sf-a" r="2.26" fill="url(#snowDot)" fill-opacity="0.52" style="animation-duration:9.98s;animation-delay:-3.62s"/></g>
+      <g transform="translate(186, 20)"><circle class="sf sf-b" r="2.69" fill="url(#snowDot)" fill-opacity="0.62" style="animation-duration:10.42s;animation-delay:-3.89s"/></g>
+      <g transform="translate(277, 20)"><circle class="sf sf-c" r="2.21" fill="url(#snowDot)" fill-opacity="0.62" style="animation-duration:9.12s;animation-delay:-8.99s"/></g>
+      <g transform="translate(315, 20)"><circle class="sf sf-a" r="2.02" fill="url(#snowDot)" fill-opacity="0.60" style="animation-duration:7.95s;animation-delay:-1.92s"/></g>
+      <g transform="translate(383, 20)"><circle class="sf sf-b" r="2.66" fill="url(#snowDot)" fill-opacity="0.67" style="animation-duration:8.13s;animation-delay:-4.66s"/></g>
+      <g transform="translate(436, 20)"><circle class="sf sf-c" r="2.22" fill="url(#snowDot)" fill-opacity="0.75" style="animation-duration:9.57s;animation-delay:-4.97s"/></g>
+      <g transform="translate(517, 20)"><circle class="sf sf-a" r="1.90" fill="url(#snowDot)" fill-opacity="0.60" style="animation-duration:8.39s;animation-delay:-1.66s"/></g>
+      <g transform="translate(587, 20)"><circle class="sf sf-b" r="2.63" fill="url(#snowDot)" fill-opacity="0.58" style="animation-duration:9.07s;animation-delay:-2.74s"/></g>
+      <g transform="translate(648, 20)"><circle class="sf sf-c" r="2.04" fill="url(#snowDot)" fill-opacity="0.55" style="animation-duration:9.50s;animation-delay:-0.27s"/></g>
+      <g transform="translate(699, 20)"><circle class="sf sf-a" r="1.86" fill="url(#snowDot)" fill-opacity="0.70" style="animation-duration:8.95s;animation-delay:-5.69s"/></g>
+      <g transform="translate(747, 20)"><circle class="sf sf-b" r="2.53" fill="url(#snowDot)" fill-opacity="0.59" style="animation-duration:8.60s;animation-delay:-8.52s"/></g>
+      <g transform="translate(804, 20)"><circle class="sf sf-c" r="2.27" fill="url(#snowDot)" fill-opacity="0.64" style="animation-duration:8.51s;animation-delay:-9.18s"/></g>
+    </g>
+
+    <!-- Terminal Commands & Freezing Motto -->
+    <g class="mono">
+      <text x="64" y="112" clip-path="url(#c1)"><tspan class="prompt">~ $ </tspan><tspan class="cmd">whoami</tspan></text>
+      <text x="64" y="142" clip-path="url(#c2)" class="out">Levi Lei · iOS &amp; full-stack TypeScript · Indie Developer</text>
+      <text x="64" y="180" clip-path="url(#c3)"><tspan class="prompt">~ $ </tspan><tspan class="cmd">echo $MOTTO</tspan></text>
+
+      <!-- Cold-mist halo that blooms behind the motto as it freezes -->
+      <ellipse class="ice-halo" cx="364" cy="214" rx="318" ry="30" fill="url(#iceHalo)"/>
+
+      <!-- 1) Warm typed motto (initial state) -->
+      <text x="64" y="222" clip-path="url(#c4)" class="big" fill="url(#mottoWarm)">Write the code. Change the world.</text>
+
+      <!-- 2) Glacial Ice Freeze-Over Layer (sweeps L->R across 5.0s -> 7.8s) -->
+      <g clip-path="url(#freezeClip)">
+        <!-- Glacial crystalline fill + bright frost rim -->
+        <text x="64" y="222" class="big" fill="url(#mottoIce)" stroke="#e0f7ff" stroke-width="0.9" stroke-opacity="0.94" filter="url(#iceGlow)">Write the code. Change the world.</text>
+        <!-- Crisp snow-white rime frost clinging organically to the upper contour of every letter -->
+        <text x="64" y="222" class="big" fill="url(#mottoFrostRim)">Write the code. Change the world.</text>
+        <!-- Periodic diagonal specular crystal sheen clipped cleanly to exact glyph outlines -->
+        <text x="64" y="222" class="big" fill="url(#iceSheenGrad)">Write the code. Change the world.</text>
+      </g>
+
+      <!-- 3) Travelling Freeze-Front Shimmer Beam (5.0s -> 7.8s) -->
+      <g class="freeze-front">
+        <rect x="52" y="189" width="26" height="44" rx="13" fill="url(#freezeBeam)"/>
+        <line x1="65" y1="191" x2="65" y2="231" stroke="#ffffff" stroke-width="1.6" stroke-opacity="0.9"/>
+      </g>
+
+      <!-- 4) Growing Faceted Icicles Hanging Below the Frozen Motto -->
+      <g>
+      <g transform="translate(73, 222)">
+        <g class="icicle-grow" style="animation-delay:5.19s;animation-duration:1.11s">
+          <path d="M-2.50 0 Q-2.10 8.6 0.00 19 Q1.90 9.1 2.50 0 Z" fill="url(#icicleBody)" stroke="#e0f7ff" stroke-opacity="0.58" stroke-width="0.45"/>
+          <path d="M-1.60 0.8 L-0.25 16.0 L0.2 6.5 Z" fill="#ffffff" fill-opacity="0.76"/>
+          <circle cx="0.00" cy="18.4" r="0.85" fill="#ffffff" fill-opacity="0.88"/>
+        </g>
+      </g>
+      <g transform="translate(109, 222)">
+        <g class="icicle-grow" style="animation-delay:5.34s;animation-duration:0.96s">
+          <path d="M-1.70 0 Q-1.43 5.0 0.00 11 Q1.29 5.3 1.70 0 Z" fill="url(#icicleBody)" stroke="#e0f7ff" stroke-opacity="0.58" stroke-width="0.45"/>
+          <path d="M-1.09 0.8 L-0.25 9.2 L0.2 3.7 Z" fill="#ffffff" fill-opacity="0.76"/>
+          <circle cx="0.00" cy="10.4" r="0.85" fill="#ffffff" fill-opacity="0.88"/>
+        </g>
+      </g>
+      <g transform="translate(127, 222)">
+        <g class="icicle-grow" style="animation-delay:5.42s;animation-duration:1.03s">
+          <path d="M-2.10 0 Q-1.76 6.8 0.00 15 Q1.60 7.2 2.10 0 Z" fill="url(#icicleBody)" stroke="#e0f7ff" stroke-opacity="0.58" stroke-width="0.45"/>
+          <path d="M-1.34 0.8 L-0.25 12.6 L0.2 5.1 Z" fill="#ffffff" fill-opacity="0.76"/>
+          <circle cx="0.00" cy="14.4" r="0.85" fill="#ffffff" fill-opacity="0.88"/>
+        </g>
+      </g>
+      <g transform="translate(181, 222)">
+        <g class="icicle-grow" style="animation-delay:5.65s;animation-duration:0.97s">
+          <path d="M-1.90 0 Q-1.60 5.4 0.00 12 Q1.44 5.8 1.90 0 Z" fill="url(#icicleBody)" stroke="#e0f7ff" stroke-opacity="0.58" stroke-width="0.45"/>
+          <path d="M-1.22 0.8 L-0.25 10.1 L0.2 4.1 Z" fill="#ffffff" fill-opacity="0.76"/>
+          <circle cx="0.00" cy="11.4" r="0.85" fill="#ffffff" fill-opacity="0.88"/>
+        </g>
+      </g>
+      <g transform="translate(199, 222)">
+        <g class="icicle-grow" style="animation-delay:5.73s;animation-duration:1.14s">
+          <path d="M-2.60 0 Q-2.18 9.5 0.00 21 Q1.98 10.1 2.60 0 Z" fill="url(#icicleBody)" stroke="#e0f7ff" stroke-opacity="0.58" stroke-width="0.45"/>
+          <path d="M-1.66 0.8 L-0.25 17.6 L0.2 7.1 Z" fill="#ffffff" fill-opacity="0.76"/>
+          <circle cx="0.00" cy="20.4" r="0.85" fill="#ffffff" fill-opacity="0.88"/>
+        </g>
+      </g>
+      <g transform="translate(253, 222)">
+        <g class="icicle-grow" style="animation-delay:5.96s;animation-duration:0.97s">
+          <path d="M-1.80 0 Q-1.51 5.4 0.00 12 Q1.37 5.8 1.80 0 Z" fill="url(#icicleBody)" stroke="#e0f7ff" stroke-opacity="0.58" stroke-width="0.45"/>
+          <path d="M-1.15 0.8 L-0.25 10.1 L0.2 4.1 Z" fill="#ffffff" fill-opacity="0.76"/>
+          <circle cx="0.00" cy="11.4" r="0.85" fill="#ffffff" fill-opacity="0.88"/>
+        </g>
+      </g>
+      <g transform="translate(289, 222)">
+        <g class="icicle-grow" style="animation-delay:6.11s;animation-duration:1.09s">
+          <path d="M-2.40 0 Q-2.02 8.1 0.00 18 Q1.82 8.6 2.40 0 Z" fill="url(#icicleBody)" stroke="#e0f7ff" stroke-opacity="0.58" stroke-width="0.45"/>
+          <path d="M-1.54 0.8 L-0.25 15.1 L0.2 6.1 Z" fill="#ffffff" fill-opacity="0.76"/>
+          <circle cx="0.00" cy="17.4" r="0.85" fill="#ffffff" fill-opacity="0.88"/>
+        </g>
+      </g>
+      <g transform="translate(325, 222)">
+        <g class="icicle-grow" style="animation-delay:6.27s;animation-duration:0.94s">
+          <path d="M-1.60 0 Q-1.34 4.5 0.00 10 Q1.22 4.8 1.60 0 Z" fill="url(#icicleBody)" stroke="#e0f7ff" stroke-opacity="0.58" stroke-width="0.45"/>
+          <path d="M-1.02 0.8 L-0.25 8.4 L0.2 3.4 Z" fill="#ffffff" fill-opacity="0.76"/>
+          <circle cx="0.00" cy="9.4" r="0.85" fill="#ffffff" fill-opacity="0.88"/>
+        </g>
+      </g>
+      <g transform="translate(361, 222)">
+        <g class="icicle-grow" style="animation-delay:6.42s;animation-duration:1.16s">
+          <path d="M-2.70 0 Q-2.27 9.9 0.00 22 Q2.05 10.6 2.70 0 Z" fill="url(#icicleBody)" stroke="#e0f7ff" stroke-opacity="0.58" stroke-width="0.45"/>
+          <path d="M-1.73 0.8 L-0.25 18.5 L0.2 7.5 Z" fill="#ffffff" fill-opacity="0.76"/>
+          <circle cx="0.00" cy="21.4" r="0.85" fill="#ffffff" fill-opacity="0.88"/>
+        </g>
+      </g>
+      <g transform="translate(415, 222)">
+        <g class="icicle-grow" style="animation-delay:6.65s;animation-duration:0.97s">
+          <path d="M-1.90 0 Q-1.60 5.4 0.00 12 Q1.44 5.8 1.90 0 Z" fill="url(#icicleBody)" stroke="#e0f7ff" stroke-opacity="0.58" stroke-width="0.45"/>
+          <path d="M-1.22 0.8 L-0.25 10.1 L0.2 4.1 Z" fill="#ffffff" fill-opacity="0.76"/>
+          <circle cx="0.00" cy="11.4" r="0.85" fill="#ffffff" fill-opacity="0.88"/>
+        </g>
+      </g>
+      <g transform="translate(433, 227)">
+        <g class="icicle-grow" style="animation-delay:6.73s;animation-duration:1.01s">
+          <path d="M-2.10 0 Q-1.76 6.3 0.00 14 Q1.60 6.7 2.10 0 Z" fill="url(#icicleBody)" stroke="#e0f7ff" stroke-opacity="0.58" stroke-width="0.45"/>
+          <path d="M-1.34 0.8 L-0.25 11.8 L0.2 4.8 Z" fill="#ffffff" fill-opacity="0.76"/>
+          <circle cx="0.00" cy="13.4" r="0.85" fill="#ffffff" fill-opacity="0.88"/>
+        </g>
+      </g>
+      <g transform="translate(487, 222)">
+        <g class="icicle-grow" style="animation-delay:6.96s;animation-duration:1.03s">
+          <path d="M-2.10 0 Q-1.76 6.8 0.00 15 Q1.60 7.2 2.10 0 Z" fill="url(#icicleBody)" stroke="#e0f7ff" stroke-opacity="0.58" stroke-width="0.45"/>
+          <path d="M-1.34 0.8 L-0.25 12.6 L0.2 5.1 Z" fill="#ffffff" fill-opacity="0.76"/>
+          <circle cx="0.00" cy="14.4" r="0.85" fill="#ffffff" fill-opacity="0.88"/>
+        </g>
+      </g>
+      <g transform="translate(505, 222)">
+        <g class="icicle-grow" style="animation-delay:7.04s;animation-duration:1.13s">
+          <path d="M-2.50 0 Q-2.10 9.0 0.00 20 Q1.90 9.6 2.50 0 Z" fill="url(#icicleBody)" stroke="#e0f7ff" stroke-opacity="0.58" stroke-width="0.45"/>
+          <path d="M-1.60 0.8 L-0.25 16.8 L0.2 6.8 Z" fill="#ffffff" fill-opacity="0.76"/>
+          <circle cx="0.00" cy="19.4" r="0.85" fill="#ffffff" fill-opacity="0.88"/>
+        </g>
+      </g>
+      <g transform="translate(559, 222)">
+        <g class="icicle-grow" style="animation-delay:7.27s;animation-duration:1.03s">
+          <path d="M-2.20 0 Q-1.85 6.8 0.00 15 Q1.67 7.2 2.20 0 Z" fill="url(#icicleBody)" stroke="#e0f7ff" stroke-opacity="0.58" stroke-width="0.45"/>
+          <path d="M-1.41 0.8 L-0.25 12.6 L0.2 5.1 Z" fill="#ffffff" fill-opacity="0.76"/>
+          <circle cx="0.00" cy="14.4" r="0.85" fill="#ffffff" fill-opacity="0.88"/>
+        </g>
+      </g>
+      <g transform="translate(595, 222)">
+        <g class="icicle-grow" style="animation-delay:7.42s;animation-duration:0.96s">
+          <path d="M-1.70 0 Q-1.43 5.0 0.00 11 Q1.29 5.3 1.70 0 Z" fill="url(#icicleBody)" stroke="#e0f7ff" stroke-opacity="0.58" stroke-width="0.45"/>
+          <path d="M-1.09 0.8 L-0.25 9.2 L0.2 3.7 Z" fill="#ffffff" fill-opacity="0.76"/>
+          <circle cx="0.00" cy="10.4" r="0.85" fill="#ffffff" fill-opacity="0.88"/>
+        </g>
+      </g>
+      <g transform="translate(613, 222)">
+        <g class="icicle-grow" style="animation-delay:7.50s;animation-duration:1.11s">
+          <path d="M-2.50 0 Q-2.10 8.6 0.00 19 Q1.90 9.1 2.50 0 Z" fill="url(#icicleBody)" stroke="#e0f7ff" stroke-opacity="0.58" stroke-width="0.45"/>
+          <path d="M-1.60 0.8 L-0.25 16.0 L0.2 6.5 Z" fill="#ffffff" fill-opacity="0.76"/>
+          <circle cx="0.00" cy="18.4" r="0.85" fill="#ffffff" fill-opacity="0.88"/>
+        </g>
+      </g>
+      <g transform="translate(631, 222)">
+        <g class="icicle-grow" style="animation-delay:7.58s;animation-duration:0.99s">
+          <path d="M-2.00 0 Q-1.68 5.9 0.00 13 Q1.52 6.2 2.00 0 Z" fill="url(#icicleBody)" stroke="#e0f7ff" stroke-opacity="0.58" stroke-width="0.45"/>
+          <path d="M-1.28 0.8 L-0.25 10.9 L0.2 4.4 Z" fill="#ffffff" fill-opacity="0.76"/>
+          <circle cx="0.00" cy="12.4" r="0.85" fill="#ffffff" fill-opacity="0.88"/>
+        </g>
+      </g>
+      </g>
+
+      <!-- 5) Twinkling Diamond Frost Sparkles Around the Frozen Motto -->
+      <g>
+      <g transform="translate(70, 196)">
+        <g class="frost-star-enter" style="animation-delay:5.35s">
+          <g class="frost-star-twinkle" style="animation-duration:3.1s;animation-delay:5.8s">
+            <use href="#iceSparkle" transform="scale(0.92)"/>
+          </g>
+        </g>
+      </g>
+      <g transform="translate(192, 214)">
+        <g class="frost-star-enter" style="animation-delay:5.85s">
+          <g class="frost-star-twinkle" style="animation-duration:2.7s;animation-delay:6.4s">
+            <use href="#iceSparkle" transform="scale(0.72)"/>
+          </g>
+        </g>
+      </g>
+      <g transform="translate(274, 194)">
+        <g class="frost-star-enter" style="animation-delay:6.25s">
+          <g class="frost-star-twinkle" style="animation-duration:3.4s;animation-delay:6.9s">
+            <use href="#iceSparkle" transform="scale(1.05)"/>
+          </g>
+        </g>
+      </g>
+      <g transform="translate(368, 229)">
+        <g class="frost-star-enter" style="animation-delay:6.60s">
+          <g class="frost-star-twinkle" style="animation-duration:2.9s;animation-delay:7.2s">
+            <use href="#iceSparkle" transform="scale(0.78)"/>
+          </g>
+        </g>
+      </g>
+      <g transform="translate(452, 193)">
+        <g class="frost-star-enter" style="animation-delay:6.95s">
+          <g class="frost-star-twinkle" style="animation-duration:3.6s;animation-delay:7.5s">
+            <use href="#iceSparkle" transform="scale(0.96)"/>
+          </g>
+        </g>
+      </g>
+      <g transform="translate(548, 218)">
+        <g class="frost-star-enter" style="animation-delay:7.35s">
+          <g class="frost-star-twinkle" style="animation-duration:2.8s;animation-delay:7.9s">
+            <use href="#iceSparkle" transform="scale(0.82)"/>
+          </g>
+        </g>
+      </g>
+      <g transform="translate(636, 195)">
+        <g class="frost-star-enter" style="animation-delay:7.70s">
+          <g class="frost-star-twinkle" style="animation-duration:3.2s;animation-delay:8.2s">
+            <use href="#iceSparkle" transform="scale(1.02)"/>
+          </g>
+        </g>
+      </g>
+      <g transform="translate(672, 198)">
+        <g class="frost-star-enter" style="animation-delay:7.90s">
+          <g class="frost-star-twinkle" style="animation-duration:3.0s;animation-delay:8.5s">
+            <use href="#iceSparkle" transform="scale(0.74)"/>
+          </g>
+        </g>
+      </g>
+      </g>
+
+      <!-- Terminal Cursor: warm blink -> frozen ice block with mini icicle -->
+      <rect class="cursor-warm" x="664" y="197" width="14" height="29" rx="1.5" fill="#e6edf3"/>
+      <g class="cursor-ice">
+        <rect x="664" y="197" width="14" height="29" rx="1.5" fill="url(#mottoIce)" stroke="#e0f7ff" stroke-width="0.8"/>
+        <rect x="665" y="198" width="12" height="5" rx="1" fill="#ffffff" fill-opacity="0.58"/>
+        <g transform="translate(671, 226)">
+          <g class="icicle-grow" style="animation-delay:7.75s;animation-duration:0.75s">
+            <path d="M-2.4 0 L0 12 L2.4 0 Z" fill="url(#icicleBody)" stroke="#e0f7ff" stroke-opacity="0.55" stroke-width="0.4"/>
+          </g>
+        </g>
+      </g>
+    </g>
+
+    <!-- Near foreground snowfall (drifts gently in front of text) -->
+    <g>
+      <g transform="translate(84, 16)"><g class="sf sf-near-a" style="animation-duration:7.44s;animation-delay:-2.10s"><use href="#snowflake6" transform="scale(0.99)"/></g></g>
+      <g transform="translate(209, 16)"><circle class="sf sf-near-b" r="3.19" fill="url(#snowDot)" fill-opacity="0.88" style="animation-duration:7.58s;animation-delay:-2.01s"/></g>
+      <g transform="translate(318, 16)"><g class="sf sf-near-a" style="animation-duration:5.74s;animation-delay:-1.90s"><use href="#snowflake6" transform="scale(0.76)"/></g></g>
+      <g transform="translate(426, 16)"><circle class="sf sf-near-b" r="2.73" fill="url(#snowDot)" fill-opacity="0.88" style="animation-duration:6.66s;animation-delay:-2.56s"/></g>
+      <g transform="translate(549, 16)"><g class="sf sf-near-a" style="animation-duration:7.00s;animation-delay:-3.10s"><use href="#snowflake6" transform="scale(1.05)"/></g></g>
+      <g transform="translate(646, 16)"><circle class="sf sf-near-b" r="2.82" fill="url(#snowDot)" fill-opacity="0.88" style="animation-duration:7.35s;animation-delay:-5.04s"/></g>
+      <g transform="translate(736, 16)"><g class="sf sf-near-a" style="animation-duration:6.92s;animation-delay:-1.28s"><use href="#snowflake6" transform="scale(0.79)"/></g></g>
+      <g transform="translate(823, 16)"><circle class="sf sf-near-b" r="3.47" fill="url(#snowDot)" fill-opacity="0.88" style="animation-duration:5.66s;animation-delay:-1.40s"/></g>
+    </g>
+  </g>
+
+  <!-- Subtle snow crust & mini icicles resting on the top outer edge of the terminal -->
+  <g>
+    <path d="M84 34 Q138 28.5 198 32.5 Q255 35.5 316 31.5 Q375 28 438 33 Q498 35.5 568 31 Q645 27.5 724 32.5 Q788 35.5 848 32.5 Q856 32.5 858 35.5 Q792 38.5 722 36 Q642 39 566 36 Q492 39 434 36.5 Q370 39 312 36.5 Q248 39 192 36.5 Q134 38.5 84 35.5 Z" fill="url(#snowCapGrad)"/>
+    <!-- Delicate small roof icicles -->
+    <path d="M168 36 L170 46 L172 36 Z" fill="url(#icicleBody)" opacity="0.82"/>
+    <path d="M352 36 L354.4 49 L356.8 36 Z" fill="url(#icicleBody)" opacity="0.78"/>
+    <path d="M620 36 L622 45 L624 36 Z" fill="url(#icicleBody)" opacity="0.82"/>
+    <path d="M748 36 L750.5 51 L753 36 Z" fill="url(#icicleBody)" opacity="0.86"/>
+    <path d="M758 36 L759.6 43 L761.2 36 Z" fill="url(#icicleBody)" opacity="0.72"/>
+  </g>
+
+  <!-- Subtle exterior atmospheric snow -->
+  <g>
+    <g transform="translate(14, 4)"><circle class="sf sf-b" r="1.8" fill="#e0f2fe" fill-opacity="0.58" style="animation-duration:8.4s;animation-delay:-1.9s"/></g>
+    <g transform="translate(96, 4)"><circle class="sf sf-a" r="1.5" fill="#e0f2fe" fill-opacity="0.58" style="animation-duration:9.8s;animation-delay:-5.2s"/></g>
+    <g transform="translate(760, 4)"><circle class="sf sf-c" r="1.9" fill="#e0f2fe" fill-opacity="0.58" style="animation-duration:7.9s;animation-delay:-3.1s"/></g>
+    <g transform="translate(866, 4)"><circle class="sf sf-a" r="1.6" fill="#e0f2fe" fill-opacity="0.58" style="animation-duration:9.1s;animation-delay:-6.4s"/></g>
+  </g>
+
+  <!-- Draped Velvet & Shearling Santa Hat perched on the top-left corner of the terminal -->
+  <g>
+    <!-- Soft contact shadow cast onto the terminal bezel -->
+    <path d="M16 58 Q38 44 68 38 L71 45 Q42 52 21 66 Z" fill="#020617" fill-opacity="0.58" filter="url(#hatShadow)"/>
+
+    <!-- Swaying back fold & dangling snow-white pom-pom (pivots around upper crest 36,12) -->
+    <g transform="translate(36, 12)">
+      <g class="hat-breeze">
+        <!-- Flopped velvet tail arching clearly out over the top-left edge -->
+        <path d="M-2 -4 C-18 -5 -30 8 -28 32 C-27 42 -21 46 -16 40 C-12 33 -11 16 2 8 Z" fill="url(#hatTailGrad)" stroke="#5c0d16" stroke-opacity="0.45" stroke-width="0.8"/>
+        <!-- Subtle highlight on the draped tail curve -->
+        <path d="M-4 -2 C-17 -2 -25 9 -24 27" fill="none" stroke="#fca5a5" stroke-opacity="0.32" stroke-width="1.2" stroke-linecap="round"/>
+        <!-- Fluffy scalloped pom-pom dangling visibly below the left edge of the cuff -->
+        <g transform="translate(-22, 46)">
+          <circle cx="0" cy="1.5" r="8.8" fill="#020617" fill-opacity="0.28" filter="url(#hatShadow)"/>
+          <path d="M0 -8.5 C2.6 -8.8 5 -7.5 6.4 -5.4 C8.6 -4.2 9.2 -1.4 8.2 1.2 C9 3.8 7.5 6.8 4.8 7.6 C2.8 9.2 -0.6 9.4 -2.8 8 C-5.8 8.4 -8.4 6 -8.4 3.2 C-9.6 0.6 -8.6 -2.8 -6.4 -4.4 C-6.2 -7.2 -3 -9 0 -8.5 Z" fill="url(#pomGrad)" stroke="#94a3b8" stroke-opacity="0.48" stroke-width="0.95"/>
+          <circle cx="-2.4" cy="-2.8" r="2.8" fill="#ffffff" fill-opacity="0.9"/>
+        </g>
+      </g>
+    </g>
+
+    <!-- Main plush crimson velvet crown -->
+    <path d="M16 49 C18 22 30 6 48 6 C60 6 68 15 69 29 C52 34 33 41 16 49 Z" fill="url(#hatVelvet)" stroke="#7f1d1d" stroke-opacity="0.4" stroke-width="0.85"/>
+    <!-- Cloth fold shadow crease -->
+    <path d="M27 42 C32 27 41 16 53 12 C45 20 39 30 37 38 Z" fill="#6f0f19" fill-opacity="0.42"/>
+    <!-- Velvet highlight ridge + subtle frost dusting -->
+    <path d="M24 36 C27 19 36 9 49 8.5 C41 12 33 21 29 34 Z" fill="url(#hatFoldHighlight)"/>
+    <path d="M35 10 Q45 6.5 56 10.5" fill="none" stroke="#ffe4e6" stroke-opacity="0.45" stroke-width="1.3" stroke-linecap="round"/>
+
+    <!-- Plush curled-shearling white fur cuff hugging the top-left corner -->
+    <g>
+      <path d="M11 49.5 C9.5 45.2 13 41 17.6 41.2 C20.2 37.4 25.6 36.2 29.8 38 C32.6 33.8 38.4 32.4 43 34 C46.2 29.8 52.2 28.4 56.8 30 C60.4 26.2 66.4 25.4 70.6 28 C74.6 29.6 75.8 34.4 72.8 37.8 C70.8 40.6 66.8 41.6 63.2 40.8 C60.2 44.2 54.6 45.4 50.2 44.2 C47 47.8 41.4 49 36.8 48 C33.4 51.6 27.8 53 23.2 52.2 C19.4 55.6 13 54.6 11 49.5 Z" fill="url(#furCuffGrad)" stroke="#94a3b8" stroke-opacity="0.42" stroke-width="0.95"/>
+      <!-- Soft inner wool tuft highlights -->
+      <path d="M17 45.5 Q22 41.5 28 43.2 M32 40.5 Q38 36.5 44 38.5 M48 36 Q54 32 60 34 M63 32 Q67 29.5 70.5 31.2" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.88"/>
+      <path d="M21 50 Q26 48.5 31 49.2 M38 45.5 Q43.5 44 48.5 44.5 M54 40.5 Q59 39 63.5 39.5" fill="none" stroke="#94a3b8" stroke-width="1" stroke-linecap="round" stroke-opacity="0.28"/>
+    </g>
   </g>
 </svg>
