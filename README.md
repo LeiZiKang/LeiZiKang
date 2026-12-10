@@ -102,26 +102,29 @@ Production problems from commercial work, and how I fixed them.
 </p>
 
 <details>
-<summary>📚 All 11 engineering write-ups (macOS &amp; AI · Backend · iOS) — click to expand (or <a href="https://levi-blog.pages.dev/">read on Blog ↗</a>)</summary>
+<summary>📚 7 more engineering write-ups (macOS &amp; AI · Backend · iOS) — click to expand (or <a href="https://levi-blog.pages.dev/">read all 11 on Blog ↗</a>)</summary>
 <br>
-
-**macOS & AI agent workflows**
-- [Treat Xcode Previews as UI unit tests when building Apple apps with AI agents](https://levi-blog.pages.dev/blog/xcode-preview-driven-ai-ui-en/) — turning `#Preview` into deterministic UI harnesses for coding agents
-- [Building Linger in Swift 6, Metal, and XDR HDR](https://levi-blog.pages.dev/blog/linger-macos-metal-hdr-lyrics-en/) — album-art shaders, EDR highlights, and ~2.6% playback overhead
-- [Turning my Mac into an Agent-Friendly Device: a 4-tier top-down permission pyramid](https://x.com/LeviLeiDev/article/2127661256270065925) — per-repo `status.json` SSOT + downward-only aggregation
-
-**Backend & infrastructure**
-- [A 49× traffic spike, 16.6% DB CPU, and an exhausted connection pool](https://levi-blog.pages.dev/blog/49x-traffic-spike-connection-pool-en/) — why an uncached maintenance check saturated Prisma's pool and the same-day cache + 503 fix
-- [Moving push notifications to FCM topics](https://levi-blog.pages.dev/blog/fcm-topic-push-en/) — Node.js push for a membership app; keeping subscriptions consistent across providers
-- [When a service can't reach Redis](https://levi-blog.pages.dev/blog/azure-redis-nat-en/) — Azure VNet integration quietly changed the outbound IP
-- [Load-testing an API with JMeter](https://levi-blog.pages.dev/blog/jmeter-load-test-en/) — one plan, three profiles, and tracing errors back to root causes
-
-**iOS**
-- [Three levels of modularizing an old UIKit project](https://levi-blog.pages.dev/blog/uikit-modularization-en/) — components, view models, packages · [demo repo](https://github.com/LeiZiKang/uikit-modularization-demo)
-- [CocoaPods → SPM, and then back again](https://levi-blog.pages.dev/blog/cocoapods-spm-rollback-en/) — planning a migration vs. planning how to land it
-- [An API mock kit on URLProtocol](https://levi-blog.pages.dev/blog/api-mock-kit-en/) — shipping screens before the backend exists
-- [A global double-tap guard with method swizzling](https://levi-blog.pages.dev/blog/swizzling-duplicate-taps/) — Objective-C runtime safety and edge-case trade-offs
-
+<p align="center">
+<a href="https://x.com/LeviLeiDev/article/2127661256270065925" title="Turning my Mac into an Agent-Friendly Device: a 4-tier top-down permission pyramid — Per-repo status.json SSOT + downward-only aggregation"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/post-list-turning-my-mac-into-an-agent-friendly-de-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/post-list-turning-my-mac-into-an-agent-friendly-de-light.svg"><img src="assets/cards/post-list-turning-my-mac-into-an-agent-friendly-de-dark.svg" width="812" alt="Turning my Mac into an Agent-Friendly Device: a 4-tier top-down permission pyramid"></picture></a>
+</p>
+<p align="center">
+<a href="https://levi-blog.pages.dev/blog/fcm-topic-push-en/" title="Moving push notifications to FCM topics — Node.js push for a membership app; keeping subscriptions consistent across providers"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/post-list-moving-push-notifications-to-fcm-topics-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/post-list-moving-push-notifications-to-fcm-topics-light.svg"><img src="assets/cards/post-list-moving-push-notifications-to-fcm-topics-dark.svg" width="812" alt="Moving push notifications to FCM topics"></picture></a>
+</p>
+<p align="center">
+<a href="https://levi-blog.pages.dev/blog/azure-redis-nat-en/" title="When a service can't reach Redis — Azure VNet integration quietly changed the outbound IP"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/post-list-when-a-service-can-t-reach-redis-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/post-list-when-a-service-can-t-reach-redis-light.svg"><img src="assets/cards/post-list-when-a-service-can-t-reach-redis-dark.svg" width="812" alt="When a service can't reach Redis"></picture></a>
+</p>
+<p align="center">
+<a href="https://levi-blog.pages.dev/blog/jmeter-load-test-en/" title="Load-testing an API with JMeter — One plan, three profiles, and tracing errors back to root causes"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/post-list-load-testing-an-api-with-jmeter-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/post-list-load-testing-an-api-with-jmeter-light.svg"><img src="assets/cards/post-list-load-testing-an-api-with-jmeter-dark.svg" width="812" alt="Load-testing an API with JMeter"></picture></a>
+</p>
+<p align="center">
+<a href="https://levi-blog.pages.dev/blog/cocoapods-spm-rollback-en/" title="CocoaPods → SPM, and then back again — Planning a migration vs. planning how to land it"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/post-list-cocoapods-spm-and-then-back-again-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/post-list-cocoapods-spm-and-then-back-again-light.svg"><img src="assets/cards/post-list-cocoapods-spm-and-then-back-again-dark.svg" width="812" alt="CocoaPods → SPM, and then back again"></picture></a>
+</p>
+<p align="center">
+<a href="https://levi-blog.pages.dev/blog/api-mock-kit-en/" title="An API mock kit on URLProtocol — Shipping screens before the backend exists"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/post-list-an-api-mock-kit-on-urlprotocol-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/post-list-an-api-mock-kit-on-urlprotocol-light.svg"><img src="assets/cards/post-list-an-api-mock-kit-on-urlprotocol-dark.svg" width="812" alt="An API mock kit on URLProtocol"></picture></a>
+</p>
+<p align="center">
+<a href="https://levi-blog.pages.dev/blog/swizzling-duplicate-taps/" title="A global double-tap guard with method swizzling — Objective-C runtime safety and edge-case trade-offs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/post-list-a-global-double-tap-guard-with-method-sw-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/post-list-a-global-double-tap-guard-with-method-sw-light.svg"><img src="assets/cards/post-list-a-global-double-tap-guard-with-method-sw-dark.svg" width="812" alt="A global double-tap guard with method swizzling"></picture></a>
+</p>
 </details>
 
 <p align="center">

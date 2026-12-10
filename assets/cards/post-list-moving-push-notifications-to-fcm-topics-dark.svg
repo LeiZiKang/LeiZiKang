@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="812" height="74" viewBox="0 0 812 74" role="img" aria-label="Moving push notifications to FCM topics">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#161b22"/>
+      <stop offset="100%" stop-color="#131820"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.75" y="0.75" width="810.5" height="72.5" rx="12" fill="url(#bg)" stroke="#30363d" stroke-width="1.2"/>
+  <rect x="1.5" y="13" width="3.5" height="48" rx="1.75" fill="#d29922"/>
+  <text x="20" y="30" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="650" fill="#f0f6fc">Moving push notifications to FCM topics</text>
+  <rect x="728" y="14" width="64" height="20" rx="10" fill="rgba(210,153,34,0.16)" stroke="rgba(227,179,65,0.38)" stroke-width="0.9"/>
+  <text x="760.0" y="27.3" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" font-weight="600" fill="#e3b341">Backend</text>
+  <text x="20" y="54" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e">Node.js push for a membership app; keeping subscriptions consistent across providers</text>
+  <text x="792" y="54" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="500" fill="#6e7681">Read ↗</text>
+</svg>

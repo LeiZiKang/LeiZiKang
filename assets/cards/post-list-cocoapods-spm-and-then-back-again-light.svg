@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="812" height="74" viewBox="0 0 812 74" role="img" aria-label="CocoaPods → SPM, and then back again">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f6f8fa"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.75" y="0.75" width="810.5" height="72.5" rx="12" fill="url(#bg)" stroke="#d0d7de" stroke-width="1.2"/>
+  <rect x="1.5" y="13" width="3.5" height="48" rx="1.75" fill="#0969da"/>
+  <text x="20" y="30" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="650" fill="#1f2328">CocoaPods → SPM, and then back again</text>
+  <rect x="753" y="14" width="39" height="20" rx="10" fill="rgba(9,105,218,0.09)" stroke="rgba(9,105,218,0.28)" stroke-width="0.9"/>
+  <text x="772.5" y="27.3" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" font-weight="600" fill="#0969da">iOS</text>
+  <text x="20" y="54" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#57606a">Planning a migration vs. planning how to land it</text>
+  <text x="792" y="54" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="500" fill="#8c959f">Read ↗</text>
+</svg>
