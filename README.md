@@ -25,16 +25,18 @@
 <p align="center">
 <sub><a href="https://github.com/LeiZiKang/BuildBeacon">BuildBeacon Repo</a> · <a href="https://leizikang.github.io/BuildBeacon/">Live Demo ↗</a> &nbsp;|&nbsp; <a href="https://github.com/LeiZiKang/iphone-mirror-use">iphone-mirror-use Repo</a> · <a href="https://leizikang.github.io/iphone-mirror-use/">Website ↗</a></sub>
 </p>
-
-<details>
-<summary>🛠️ More open-source developer tools — agent-memory, codex-delegate, clawd-usage-weather</summary>
-<br>
-
-- [**agent-memory**](https://github.com/LeiZiKang/agent-memory) — plain-file project memory + bloat linter shared by Claude Code and Codex
-- [**codex-delegate**](https://github.com/LeiZiKang/codex-delegate) — brief / build / review delegation workflow between Claude Code and local Codex CLI
-- [**clawd-usage-weather**](https://github.com/LeiZiKang/clawd-usage-weather) — TypeScript status-line extension with local usage forecasting
-
-</details>
+<p align="center">
+<a href="https://github.com/LeiZiKang/agent-memory" title="agent-memory — plain-file project memory + bloat linter shared by Claude Code and Codex"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/oss-agent-memory-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/oss-agent-memory-light.svg"><img src="assets/cards/oss-agent-memory-dark.svg" width="402" alt="agent-memory"></picture></a>&nbsp;&nbsp;<a href="https://github.com/LeiZiKang/codex-delegate" title="codex-delegate — brief / build / review delegation workflow between Claude Code and local Codex CLI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/oss-codex-delegate-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/oss-codex-delegate-light.svg"><img src="assets/cards/oss-codex-delegate-dark.svg" width="402" alt="codex-delegate"></picture></a>
+</p>
+<p align="center">
+<sub><a href="https://github.com/LeiZiKang/agent-memory">agent-memory Repo</a> &nbsp;|&nbsp; <a href="https://github.com/LeiZiKang/codex-delegate">codex-delegate Repo</a></sub>
+</p>
+<p align="center">
+<a href="https://github.com/LeiZiKang/clawd-usage-weather" title="clawd-usage-weather — TypeScript status-line extension with hopping Clawd &amp; local usage forecast"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/oss-clawd-usage-weather-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/oss-clawd-usage-weather-light.svg"><img src="assets/cards/oss-clawd-usage-weather-dark.svg" width="402" alt="clawd-usage-weather"></picture></a>&nbsp;&nbsp;<a href="https://github.com/LeiZiKang/CodexSessionViewer" title="CodexSessionViewer — native SwiftUI macOS GUI for browsing local Codex &amp; Claude Code JSONL logs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/oss-codex-session-viewer-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/oss-codex-session-viewer-light.svg"><img src="assets/cards/oss-codex-session-viewer-dark.svg" width="402" alt="CodexSessionViewer"></picture></a>
+</p>
+<p align="center">
+<sub><a href="https://github.com/LeiZiKang/clawd-usage-weather">clawd-usage-weather Repo</a> &nbsp;|&nbsp; <a href="https://github.com/LeiZiKang/CodexSessionViewer">CodexSessionViewer Repo</a></sub>
+</p>
 <!-- OSS:END -->
 
 <p align="center">
@@ -57,77 +59,6 @@
 <p align="center">
 <a href="https://glasswitch.pages.dev/" title="Glasswitch — default browser switcher (macOS)"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/glasswitch-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/glasswitch-light.svg"><img src="assets/cards/glasswitch-dark.svg" width="196" alt="Glasswitch"></picture></a>&nbsp;&nbsp;<a href="https://github.com/LeiZiKang/CodexSessionViewer" title="Codex Session Viewer — native GUI for local Codex / Claude Code logs (macOS)"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/codex-viewer-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/codex-viewer-light.svg"><img src="assets/cards/codex-viewer-dark.svg" width="196" alt="Codex Session Viewer"></picture></a>&nbsp;&nbsp;<a href="https://apps.apple.com/app/id6819075811" title="MindNotes – Quick Capture — floating Markdown quick-capture (macOS)"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/mindnotes-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/mindnotes-light.svg"><img src="assets/cards/mindnotes-dark.svg" width="196" alt="MindNotes – Quick Capture"></picture></a>&nbsp;&nbsp;<a href="https://github.com/LeiZiKang/UTCTimeLooker" title="UTC Time Looker — instant UTC timestamp converter (macOS)"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/utc-time-looker-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/utc-time-looker-light.svg"><img src="assets/cards/utc-time-looker-dark.svg" width="196" alt="UTC Time Looker"></picture></a>
 </p>
-
-<details>
-<summary>🖼️ Website &amp; App Previews — click to expand</summary>
-<br>
-<table>
-  <tr>
-    <td align="center" width="50%" valign="top">
-      <a href="https://linger.levicraft.app/">
-        <img src="https://raw.githubusercontent.com/LeiZiKang/portfolio/main/assets/linger.jpg" width="100%" alt="Linger floating lyrics window"><br>
-        <b>Linger</b>
-      </a><br>
-      <sub>macOS · floating desktop lyrics with Metal aurora &amp; XDR HDR</sub>
-    </td>
-    <td align="center" width="50%" valign="top">
-      <a href="https://sugarwatt.levicraft.app/">
-        <img src="https://raw.githubusercontent.com/LeiZiKang/portfolio/main/assets/sugarwatt.jpg" width="100%" alt="SugarWatt live telemetry dashboard"><br>
-        <b>SugarWatt</b>
-      </a><br>
-      <sub>iOS · watchOS · macOS · smart charger telemetry &amp; port control across Apple devices</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%" valign="top">
-      <a href="https://apps.apple.com/app/id6813858427">
-        <img src="https://raw.githubusercontent.com/LeiZiKang/portfolio/main/assets/moontide.jpg" width="100%" alt="Moontide iPhone check-in, cycle insights, and Apple Watch screens"><br>
-        <b>Moontide</b>
-      </a><br>
-      <sub>iOS · watchOS · warm, privacy-first cycle companion with Live Activities &amp; Apple Watch check-ins</sub>
-    </td>
-    <td align="center" width="50%" valign="top">
-      <a href="https://voltyn.pages.dev/en/">
-        <img src="https://raw.githubusercontent.com/LeiZiKang/portfolio/main/assets/voltyn.jpg" width="100%" alt="Voltyn screenshot from the Mac App Store"><br>
-        <b>Voltyn</b>
-      </a><br>
-      <sub>macOS · Apple Silicon power &amp; battery monitor</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%" valign="top">
-      <a href="https://glasswitch.pages.dev/">
-        <img src="https://raw.githubusercontent.com/LeiZiKang/portfolio/main/assets/glasswitch.jpg" width="100%" alt="Glasswitch screenshot from the Mac App Store"><br>
-        <b>Glasswitch</b>
-      </a><br>
-      <sub>macOS · default browser switcher</sub>
-    </td>
-    <td align="center" width="50%" valign="top">
-      <a href="https://github.com/LeiZiKang/CodexSessionViewer">
-        <img src="https://raw.githubusercontent.com/LeiZiKang/portfolio/main/assets/codex-viewer.jpg" width="100%" alt="Codex Session Viewer screenshot"><br>
-        <b>Codex Session Viewer</b>
-      </a><br>
-      <sub>macOS · native GUI for local Codex / Claude Code logs</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%" valign="top">
-      <a href="https://apps.apple.com/app/id6819075811">
-        <img src="https://raw.githubusercontent.com/LeiZiKang/portfolio/main/assets/mindnotes.jpg" width="100%" alt="MindNotes screenshot from the Mac App Store"><br>
-        <b>MindNotes – Quick Capture</b>
-      </a><br>
-      <sub>macOS · floating Markdown quick-capture</sub>
-    </td>
-    <td align="center" width="50%" valign="top">
-      <a href="https://github.com/LeiZiKang/UTCTimeLooker">
-        <img src="https://raw.githubusercontent.com/LeiZiKang/portfolio/main/assets/utc-time-looker.jpg" width="100%" alt="UTC Time Looker screenshot"><br>
-        <b>UTC Time Looker</b>
-      </a><br>
-      <sub>macOS · instant UTC timestamp converter</sub>
-    </td>
-  </tr>
-</table>
-</details>
 </details>
 <!-- APPS:END -->
 
