@@ -16,6 +16,35 @@
   </picture>
 </p>
 
+### 🧩 Open Source Projects
+
+<!-- OSS:START -->
+<p align="center">
+<a href="https://github.com/LeiZiKang/BuildBeacon" title="BuildBeacon — native macOS menu bar &amp; Wallboard monitor for Xcode Cloud, with agent-native CLI wakeup"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/oss-buildbeacon-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/oss-buildbeacon-light.svg"><img src="assets/cards/oss-buildbeacon-dark.svg" width="402" alt="BuildBeacon"></picture></a>&nbsp;&nbsp;<a href="https://github.com/LeiZiKang/iphone-mirror-use" title="iphone-mirror-use — fast, non-intrusive background macOS iPhone Mirroring &amp; Mac app automation for AI agents"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/oss-iphone-mirror-use-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/oss-iphone-mirror-use-light.svg"><img src="assets/cards/oss-iphone-mirror-use-dark.svg" width="402" alt="iphone-mirror-use"></picture></a>
+</p>
+<p align="center">
+<sub><a href="https://github.com/LeiZiKang/BuildBeacon">BuildBeacon Repo</a> · <a href="https://leizikang.github.io/BuildBeacon/">Live Demo ↗</a> &nbsp;|&nbsp; <a href="https://github.com/LeiZiKang/iphone-mirror-use">iphone-mirror-use Repo</a> · <a href="https://leizikang.github.io/iphone-mirror-use/">Website ↗</a></sub>
+</p>
+
+<details>
+<summary>🛠️ More open-source developer tools — agent-memory, codex-delegate, clawd-usage-weather</summary>
+<br>
+
+- [**agent-memory**](https://github.com/LeiZiKang/agent-memory) — plain-file project memory + bloat linter shared by Claude Code and Codex
+- [**codex-delegate**](https://github.com/LeiZiKang/codex-delegate) — brief / build / review delegation workflow between Claude Code and local Codex CLI
+- [**clawd-usage-weather**](https://github.com/LeiZiKang/clawd-usage-weather) — TypeScript status-line extension with local usage forecasting
+
+</details>
+<!-- OSS:END -->
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
+    <img src="assets/divider-dark.svg" width="100%" alt="">
+  </picture>
+</p>
+
 ### 🚀 Shipped Apps
 
 <!-- APPS:START -->
@@ -150,24 +179,6 @@ Production problems from commercial work, and how I fixed them.
 - [A global double-tap guard with method swizzling](https://levi-blog.pages.dev/blog/swizzling-duplicate-taps/) — Objective-C runtime safety and edge-case trade-offs
 
 <sub>[All posts on the blog →](https://levi-blog.pages.dev/)</sub>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
-    <img src="assets/divider-dark.svg" width="100%" alt="">
-  </picture>
-</p>
-
-### 🛠️ Open-source developer tools
-
-<!-- OSS:START -->
-- [**BuildBeacon**](https://github.com/LeiZiKang/BuildBeacon) — native macOS menu bar & Wallboard monitor for Xcode Cloud across all Apple projects, with agent-native CLI wakeup (`buildbeacon wait`) · [Live Demo](https://leizikang.github.io/BuildBeacon/)
-- [**iphone-mirror-use**](https://github.com/LeiZiKang/iphone-mirror-use) — fast, non-intrusive background macOS iPhone Mirroring & Mac app automation for AI agents (19 MCP tools + CLI + guarded managed clipboard + Metal HUD) · [Website](https://leizikang.github.io/iphone-mirror-use/)
-- [**agent-memory**](https://github.com/LeiZiKang/agent-memory) — plain-file project memory + bloat linter shared by Claude Code and Codex
-- [**codex-delegate**](https://github.com/LeiZiKang/codex-delegate) — brief / build / review delegation workflow between Claude Code and local Codex CLI
-- [**clawd-usage-weather**](https://github.com/LeiZiKang/clawd-usage-weather) — TypeScript status-line extension with local usage forecasting
-<!-- OSS:END -->
 
 <p align="center">
   <picture>
