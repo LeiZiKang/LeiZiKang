@@ -30,8 +30,8 @@
     <path d="M16 49 H48 C51 49 53 46.8 53 44.3 C53 42 51.2 40.2 48.8 40 C48.2 37.3 45.8 35.5 43 35.5 C40.5 35.5 38.4 37 37.6 39.1 C36.9 38.8 36.1 38.6 35.3 38.6 C32.7 38.6 30.6 40.5 30.3 43 H16 C13.8 43 12 44.3 12 46 C12 47.7 13.8 49 16 49 Z" fill="#f0f6fc" fill-opacity="0.88"/>
   </g>
   <text x="100" y="39" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="650" fill="#f0f6fc">clawd-usage-weather</text>
-  <rect x="276" y="23" width="106" height="20" rx="10" fill="rgba(247,129,102,0.16)" stroke="rgba(255,161,152,0.38)" stroke-width="0.9"/>
-  <text x="329.0" y="36.2" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" font-weight="600" fill="#ffa198">Agent Tool · TS</text>
+  <rect x="318" y="23" width="64" height="20" rx="10" fill="rgba(247,129,102,0.16)" stroke="rgba(255,161,152,0.38)" stroke-width="0.9"/>
+  <text x="350.0" y="36.2" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" font-weight="600" fill="#ffa198">OSS · TS</text>
   <text x="100" y="61" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e">Hopping Clawd &amp; local token usage weather</text>
   <text x="100" y="79" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e">forecast above your Claude Code prompt</text>
   <rect x="20" y="106" width="81" height="22" rx="11" fill="rgba(247,129,102,0.16)" stroke="rgba(255,161,152,0.38)" stroke-width="0.9"/>

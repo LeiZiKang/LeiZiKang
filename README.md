@@ -20,16 +20,16 @@
 
 <!-- OSS:START -->
 <p align="center">
-<a href="https://github.com/LeiZiKang/BuildBeacon" title="BuildBeacon v0.5.12 — Free, MIT open-source, Apple-notarized Universal macOS monitor for Xcode Cloud with live Dock &amp; cloud-left budding menu bar icon, MacPresentationKit, Pin (⇧⌘P), per-app Checked/Stale state, Run History, Keychain .p8 API, Sparkle 2 &amp; CLI wakeup"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/oss-buildbeacon-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/oss-buildbeacon-light.svg"><img src="assets/cards/oss-buildbeacon-dark.svg" width="402" alt="BuildBeacon"></picture></a>&nbsp;&nbsp;<a href="https://github.com/LeiZiKang/fuck-anthropic-guard" title="fuck-anthropic-guard v0.6.0 — Native macOS Network System Extension (NEFilterDataProvider), Controlled Hot Reload, Claude Desktop update window &amp; Sparkle 2 Ed25519 auto-updates"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/oss-fuck-anthropic-guard-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/oss-fuck-anthropic-guard-light.svg"><img src="assets/cards/oss-fuck-anthropic-guard-dark.svg" width="402" alt="fuck-anthropic-guard"></picture></a>
+<a href="https://github.com/LeiZiKang/BuildBeacon" title="BuildBeacon v0.3.1 — native macOS Main Window &amp; Dock-only / menu bar monitor for Xcode Cloud, with project app icons, search &amp; agent wakeup"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/oss-buildbeacon-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/oss-buildbeacon-light.svg"><img src="assets/cards/oss-buildbeacon-dark.svg" width="402" alt="BuildBeacon"></picture></a>&nbsp;&nbsp;<a href="https://github.com/LeiZiKang/iphone-mirror-use" title="iphone-mirror-use — fast, non-intrusive background macOS iPhone Mirroring &amp; Mac app automation for AI agents"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/oss-iphone-mirror-use-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/oss-iphone-mirror-use-light.svg"><img src="assets/cards/oss-iphone-mirror-use-dark.svg" width="402" alt="iphone-mirror-use"></picture></a>
 </p>
 <p align="center">
-<sub><a href="https://github.com/LeiZiKang/BuildBeacon">BuildBeacon Repo</a> · <a href="https://leizikang.github.io/BuildBeacon/">Live Demo ↗</a> &nbsp;|&nbsp; <a href="https://github.com/LeiZiKang/fuck-anthropic-guard">fuck-anthropic-guard Repo</a> · <a href="https://leizikang.github.io/fuck-anthropic-guard/">Website ↗</a></sub>
+<sub><a href="https://github.com/LeiZiKang/BuildBeacon">BuildBeacon Repo</a> · <a href="https://leizikang.github.io/BuildBeacon/">Live Demo ↗</a> &nbsp;|&nbsp; <a href="https://github.com/LeiZiKang/iphone-mirror-use">iphone-mirror-use Repo</a> · <a href="https://leizikang.github.io/iphone-mirror-use/">Website ↗</a></sub>
 </p>
 <p align="center">
-<a href="https://github.com/LeiZiKang/iphone-mirror-use" title="iphone-mirror-use — fast, non-intrusive background macOS iPhone Mirroring &amp; Mac app automation for AI agents"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/oss-iphone-mirror-use-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/oss-iphone-mirror-use-light.svg"><img src="assets/cards/oss-iphone-mirror-use-dark.svg" width="402" alt="iphone-mirror-use"></picture></a>&nbsp;&nbsp;<a href="https://github.com/LeiZiKang/agent-memory" title="agent-memory — plain-file project memory + bloat linter shared by Claude Code and Codex"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/oss-agent-memory-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/oss-agent-memory-light.svg"><img src="assets/cards/oss-agent-memory-dark.svg" width="402" alt="agent-memory"></picture></a>
+<a href="https://github.com/LeiZiKang/fuck-anthropic-guard" title="fuck-anthropic-guard v0.5.0 — Native macOS Network System Extension (NEFilterDataProvider), BSM audit_token &amp; Mach XPC guard"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/oss-fuck-anthropic-guard-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/oss-fuck-anthropic-guard-light.svg"><img src="assets/cards/oss-fuck-anthropic-guard-dark.svg" width="402" alt="fuck-anthropic-guard"></picture></a>&nbsp;&nbsp;<a href="https://github.com/LeiZiKang/agent-memory" title="agent-memory — plain-file project memory + bloat linter shared by Claude Code and Codex"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/oss-agent-memory-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/oss-agent-memory-light.svg"><img src="assets/cards/oss-agent-memory-dark.svg" width="402" alt="agent-memory"></picture></a>
 </p>
 <p align="center">
-<sub><a href="https://github.com/LeiZiKang/iphone-mirror-use">iphone-mirror-use Repo</a> · <a href="https://leizikang.github.io/iphone-mirror-use/">Website ↗</a> &nbsp;|&nbsp; <a href="https://github.com/LeiZiKang/agent-memory">agent-memory Repo</a> · <a href="https://leizikang.github.io/agent-memory/">Website ↗</a></sub>
+<sub><a href="https://github.com/LeiZiKang/fuck-anthropic-guard">fuck-anthropic-guard Repo</a> · <a href="https://leizikang.github.io/fuck-anthropic-guard/">Website ↗</a> &nbsp;|&nbsp; <a href="https://github.com/LeiZiKang/agent-memory">agent-memory Repo</a> · <a href="https://leizikang.github.io/agent-memory/">Website ↗</a></sub>
 </p>
 <p align="center">
 <a href="https://github.com/LeiZiKang/codex-delegate" title="codex-delegate — brief / build / review delegation workflow between Claude Code and local Codex CLI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/oss-codex-delegate-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/oss-codex-delegate-light.svg"><img src="assets/cards/oss-codex-delegate-dark.svg" width="402" alt="codex-delegate"></picture></a>&nbsp;&nbsp;<a href="https://github.com/LeiZiKang/clawd-usage-weather" title="clawd-usage-weather — TypeScript status-line extension with hopping Clawd &amp; local usage forecast"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/oss-clawd-usage-weather-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/oss-clawd-usage-weather-light.svg"><img src="assets/cards/oss-clawd-usage-weather-dark.svg" width="402" alt="clawd-usage-weather"></picture></a>
@@ -37,6 +37,14 @@
 <p align="center">
 <sub><a href="https://github.com/LeiZiKang/codex-delegate">codex-delegate Repo</a> · <a href="https://leizikang.github.io/codex-delegate/">Website ↗</a> &nbsp;|&nbsp; <a href="https://github.com/LeiZiKang/clawd-usage-weather">clawd-usage-weather Repo</a> · <a href="https://leizikang.github.io/clawd-usage-weather/">Website ↗</a></sub>
 </p>
+
+<details>
+<summary>🛠️ More open-source developer tools — CaffeineKinetics</summary>
+<br>
+
+- [**CaffeineKinetics**](https://github.com/LeiZiKang/CaffeineKinetics) — zero-dependency Swift 6.2 one-compartment Bateman caffeine absorption & half-life elimination library (v1.0.0, MIT) with single-point Digital Crown scrubber snapshots & bilingual interactive playground · [Playground](https://leizikang.github.io/CaffeineKinetics/)
+
+</details>
 <!-- OSS:END -->
 
 <p align="center">
@@ -50,8 +58,8 @@
 ### 🚀 Shipped Apps
 
 <!-- APPS:START -->
-<details open>
-<summary>8 shipped apps across macOS, iOS &amp; watchOS — click to collapse (or <a href="https://leizikang.github.io/portfolio/#apps">browse on Portfolio ↗</a>)</summary>
+<details>
+<summary>8 shipped apps across macOS, iOS &amp; watchOS — click to expand (or <a href="https://leizikang.github.io/portfolio/#apps">browse on Portfolio ↗</a>)</summary>
 <br>
 <p align="center">
 <a href="https://linger.levicraft.app/" title="Linger — floating desktop lyrics with Metal aurora &amp; XDR HDR (macOS)"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/linger-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/linger-light.svg"><img src="assets/cards/linger-dark.svg" width="196" alt="Linger"></picture></a>&nbsp;&nbsp;<a href="https://sugarwatt.levicraft.app/" title="SugarWatt — smart charger telemetry &amp; port control across Apple devices (iOS · watchOS · macOS)"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/sugarwatt-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/sugarwatt-light.svg"><img src="assets/cards/sugarwatt-dark.svg" width="196" alt="SugarWatt"></picture></a>&nbsp;&nbsp;<a href="https://apps.apple.com/app/id6813858427" title="Moontide — warm, privacy-first cycle companion with Live Activities &amp; Apple Watch check-ins (iOS · watchOS)"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/moontide-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/moontide-light.svg"><img src="assets/cards/moontide-dark.svg" width="196" alt="Moontide"></picture></a>&nbsp;&nbsp;<a href="https://voltyn.pages.dev/en/" title="Voltyn — Apple Silicon power &amp; battery monitor (macOS)"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/voltyn-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/voltyn-light.svg"><img src="assets/cards/voltyn-dark.svg" width="196" alt="Voltyn"></picture></a>
@@ -72,15 +80,13 @@
 
 ### 💼 Experience
 
-<p align="center">
-<a href="https://leizikang.github.io/portfolio/#apps" title="Indie Developer · macOS, iOS &amp; watchOS (2026.06 – now)"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/exp-indie-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/exp-indie-light.svg"><img src="assets/cards/exp-indie-dark.svg" width="812" alt="Indie Developer"></picture></a>
-</p>
-<p align="center">
-<a href="https://leizikang.github.io/portfolio/#career" title="ESD Services Limited · Mobile &amp; Full-Stack Developer · Hong Kong Clients (2024.12 – 2026.06)"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/exp-esd-services-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/exp-esd-services-light.svg"><img src="assets/cards/exp-esd-services-dark.svg" width="812" alt="ESD Services Limited"></picture></a>
-</p>
-<p align="center">
-<a href="https://leizikang.github.io/portfolio/#career" title="Early iOS Roles · Health, Wearables &amp; Social Video · Shenzhen (2023.07 – 2024.10)"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/exp-early-ios-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/exp-early-ios-light.svg"><img src="assets/cards/exp-early-ios-dark.svg" width="812" alt="Early iOS Roles"></picture></a>
-</p>
+**Indie Developer** — macOS, iOS & watchOS · `2026.06 – now`
+
+**ESD Services Limited (Hong Kong)** — Mobile & Full-Stack Developer · `2024.12 – 2026.06`<br>
+<sub>Delivered banking & retail iOS apps (UIKit / Swift / OC interop), a pnpm/Turborepo e-commerce backend + Clean-Architecture push microservice (49× spike recovery), a React/dnd-kit drag-and-drop CMS form builder, and Next.js enterprise platforms.</sub>
+
+**Early iOS Roles, Shenzhen** · `2023.07 – 2024.10`<br>
+<sub>Health app client UI, wearable-device iOS SDK delivery, and a social video feed app.</sub>
 
 <p align="center">
   <picture>
@@ -94,38 +100,24 @@
 
 Production problems from commercial work, and how I fixed them.
 
-<p align="center">
-<a href="https://levi-blog.pages.dev/blog/xcode-preview-driven-ai-ui-en/" title="Xcode Previews as AI UI Unit Tests — Turning #Preview into deterministic UI test harnesses for coding agents on Apple apps"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/post-xcode-preview-ai-ui-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/post-xcode-preview-ai-ui-light.svg"><img src="assets/cards/post-xcode-preview-ai-ui-dark.svg" width="402" alt="Xcode Previews as AI UI Unit Tests"></picture></a>&nbsp;&nbsp;<a href="https://levi-blog.pages.dev/blog/linger-macos-metal-hdr-lyrics-en/" title="Building Linger with Metal &amp; XDR HDR — Album-art fragment shaders, EDR highlights and ~2.6% playback overhead on macOS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/post-linger-metal-hdr-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/post-linger-metal-hdr-light.svg"><img src="assets/cards/post-linger-metal-hdr-dark.svg" width="402" alt="Building Linger with Metal &amp; XDR HDR"></picture></a>
-</p>
-<p align="center">
-<a href="https://levi-blog.pages.dev/blog/49x-traffic-spike-connection-pool-en/" title="49× Traffic Spike &amp; Exhausted DB Pool — Why an uncached check saturated Prisma's pool at 16.6% CPU + same-day cache/503 fix"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/post-49x-spike-pool-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/post-49x-spike-pool-light.svg"><img src="assets/cards/post-49x-spike-pool-dark.svg" width="402" alt="49× Traffic Spike &amp; Exhausted DB Pool"></picture></a>&nbsp;&nbsp;<a href="https://levi-blog.pages.dev/blog/uikit-modularization-en/" title="Modularizing a Legacy UIKit Project — Three pragmatic levels: UI components, ViewModels, Swift Packages + live demo repo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/post-uikit-modularization-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/post-uikit-modularization-light.svg"><img src="assets/cards/post-uikit-modularization-dark.svg" width="402" alt="Modularizing a Legacy UIKit Project"></picture></a>
-</p>
+**macOS & AI agent workflows**
+- [Treat Xcode Previews as UI unit tests when building Apple apps with AI agents](https://levi-blog.pages.dev/blog/xcode-preview-driven-ai-ui-en/) — turning `#Preview` into deterministic UI harnesses for coding agents
+- [Building Linger in Swift 6, Metal, and XDR HDR](https://levi-blog.pages.dev/blog/linger-macos-metal-hdr-lyrics-en/) — album-art shaders, EDR highlights, and ~2.6% playback overhead
+- [Turning my Mac into an Agent-Friendly Device: a 4-tier top-down permission pyramid](https://x.com/LeviLeiDev/article/2127661256270065925) — per-repo `status.json` SSOT + downward-only aggregation
 
-<details>
-<summary>📚 7 more engineering write-ups (macOS &amp; AI · Backend · iOS) — click to expand (or <a href="https://levi-blog.pages.dev/">read all 11 on Blog ↗</a>)</summary>
-<br>
-<p align="center">
-<a href="https://x.com/LeviLeiDev/article/2127661256270065925" title="Turning my Mac into an Agent-Friendly Device: a 4-tier top-down permission pyramid — Per-repo status.json SSOT + downward-only aggregation"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/post-list-turning-my-mac-into-an-agent-friendly-de-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/post-list-turning-my-mac-into-an-agent-friendly-de-light.svg"><img src="assets/cards/post-list-turning-my-mac-into-an-agent-friendly-de-dark.svg" width="812" alt="Turning my Mac into an Agent-Friendly Device: a 4-tier top-down permission pyramid"></picture></a>
-</p>
-<p align="center">
-<a href="https://levi-blog.pages.dev/blog/fcm-topic-push-en/" title="Moving push notifications to FCM topics — Node.js push for a membership app; keeping subscriptions consistent across providers"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/post-list-moving-push-notifications-to-fcm-topics-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/post-list-moving-push-notifications-to-fcm-topics-light.svg"><img src="assets/cards/post-list-moving-push-notifications-to-fcm-topics-dark.svg" width="812" alt="Moving push notifications to FCM topics"></picture></a>
-</p>
-<p align="center">
-<a href="https://levi-blog.pages.dev/blog/azure-redis-nat-en/" title="When a service can't reach Redis — Azure VNet integration quietly changed the outbound IP"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/post-list-when-a-service-can-t-reach-redis-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/post-list-when-a-service-can-t-reach-redis-light.svg"><img src="assets/cards/post-list-when-a-service-can-t-reach-redis-dark.svg" width="812" alt="When a service can't reach Redis"></picture></a>
-</p>
-<p align="center">
-<a href="https://levi-blog.pages.dev/blog/jmeter-load-test-en/" title="Load-testing an API with JMeter — One plan, three profiles, and tracing errors back to root causes"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/post-list-load-testing-an-api-with-jmeter-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/post-list-load-testing-an-api-with-jmeter-light.svg"><img src="assets/cards/post-list-load-testing-an-api-with-jmeter-dark.svg" width="812" alt="Load-testing an API with JMeter"></picture></a>
-</p>
-<p align="center">
-<a href="https://levi-blog.pages.dev/blog/cocoapods-spm-rollback-en/" title="CocoaPods → SPM, and then back again — Planning a migration vs. planning how to land it"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/post-list-cocoapods-spm-and-then-back-again-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/post-list-cocoapods-spm-and-then-back-again-light.svg"><img src="assets/cards/post-list-cocoapods-spm-and-then-back-again-dark.svg" width="812" alt="CocoaPods → SPM, and then back again"></picture></a>
-</p>
-<p align="center">
-<a href="https://levi-blog.pages.dev/blog/api-mock-kit-en/" title="An API mock kit on URLProtocol — Shipping screens before the backend exists"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/post-list-an-api-mock-kit-on-urlprotocol-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/post-list-an-api-mock-kit-on-urlprotocol-light.svg"><img src="assets/cards/post-list-an-api-mock-kit-on-urlprotocol-dark.svg" width="812" alt="An API mock kit on URLProtocol"></picture></a>
-</p>
-<p align="center">
-<a href="https://levi-blog.pages.dev/blog/swizzling-duplicate-taps/" title="A global double-tap guard with method swizzling — Objective-C runtime safety and edge-case trade-offs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/post-list-a-global-double-tap-guard-with-method-sw-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/post-list-a-global-double-tap-guard-with-method-sw-light.svg"><img src="assets/cards/post-list-a-global-double-tap-guard-with-method-sw-dark.svg" width="812" alt="A global double-tap guard with method swizzling"></picture></a>
-</p>
-</details>
+**Backend & infrastructure**
+- [A 49× traffic spike, 16.6% DB CPU, and an exhausted connection pool](https://levi-blog.pages.dev/blog/49x-traffic-spike-connection-pool-en/) — why an uncached maintenance check saturated Prisma's pool and the same-day cache + 503 fix
+- [Moving push notifications to FCM topics](https://levi-blog.pages.dev/blog/fcm-topic-push-en/) — Node.js push for a membership app; keeping subscriptions consistent across providers
+- [When a service can't reach Redis](https://levi-blog.pages.dev/blog/azure-redis-nat-en/) — Azure VNet integration quietly changed the outbound IP
+- [Load-testing an API with JMeter](https://levi-blog.pages.dev/blog/jmeter-load-test-en/) — one plan, three profiles, and tracing errors back to root causes
+
+**iOS**
+- [Three levels of modularizing an old UIKit project](https://levi-blog.pages.dev/blog/uikit-modularization-en/) — components, view models, packages · [demo repo](https://github.com/LeiZiKang/uikit-modularization-demo)
+- [CocoaPods → SPM, and then back again](https://levi-blog.pages.dev/blog/cocoapods-spm-rollback-en/) — planning a migration vs. planning how to land it
+- [An API mock kit on URLProtocol](https://levi-blog.pages.dev/blog/api-mock-kit-en/) — shipping screens before the backend exists
+- [A global double-tap guard with method swizzling](https://levi-blog.pages.dev/blog/swizzling-duplicate-taps/) — Objective-C runtime safety and edge-case trade-offs
+
+<sub>[All posts on the blog →](https://levi-blog.pages.dev/)</sub>
 
 <p align="center">
   <picture>
