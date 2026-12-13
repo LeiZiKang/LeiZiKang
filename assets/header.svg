@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="276" viewBox="0 0 880 276" role="img" aria-label="Levi Lei · iOS &amp; full-stack TypeScript · Indie Developer. Write the code. Change the world. (Christmas Edition)">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="276" viewBox="0 0 880 276" role="img" aria-label="Levi Lei · iOS &amp; full-stack TypeScript · Indie Developer. Start from nothing to build something. (Christmas Edition)">
   <defs>
     <!-- Deep winter-night terminal canvas -->
     <linearGradient id="termBg" x1="0" y1="0" x2="0.18" y2="1">
@@ -218,7 +218,7 @@
       .prompt { fill: #6ee7a8; font-size: 16px; }
       .cmd { fill: #e6edf3; font-size: 16px; }
       .out { fill: #a5b8cc; font-size: 16px; }
-      .big { font-size: 30px; font-weight: 700; }
+      .big { font-size: 26px; font-weight: 700; }
 
       /* Terminal cursor: blinks warmly after typing, then freezes icy cyan */
       .cursor-warm { opacity: 0; animation: curShow 0s 4.65s forwards, curBlink 1s steps(1) 4.65s infinite, curHide 0.35s ease 7.7s forwards; }
@@ -538,16 +538,16 @@
       <ellipse class="ice-halo" cx="364" cy="214" rx="318" ry="30" fill="url(#iceHalo)"/>
 
       <!-- 1) Warm typed motto (initial state) -->
-      <text x="64" y="222" clip-path="url(#c4)" class="big" fill="url(#mottoWarm)">Write the code. Change the world.</text>
+      <text x="64" y="222" clip-path="url(#c4)" class="big" fill="url(#mottoWarm)">Start from nothing to build something.</text>
 
       <!-- 2) Glacial Ice Freeze-Over Layer (sweeps L->R across 5.0s -> 7.8s) -->
       <g clip-path="url(#freezeClip)">
         <!-- Glacial crystalline fill + bright frost rim -->
-        <text x="64" y="222" class="big" fill="url(#mottoIce)" stroke="#e0f7ff" stroke-width="0.9" stroke-opacity="0.94" filter="url(#iceGlow)">Write the code. Change the world.</text>
+        <text x="64" y="222" class="big" fill="url(#mottoIce)" stroke="#e0f7ff" stroke-width="0.9" stroke-opacity="0.94" filter="url(#iceGlow)">Start from nothing to build something.</text>
         <!-- Crisp snow-white rime frost clinging organically to the upper contour of every letter -->
-        <text x="64" y="222" class="big" fill="url(#mottoFrostRim)">Write the code. Change the world.</text>
+        <text x="64" y="222" class="big" fill="url(#mottoFrostRim)">Start from nothing to build something.</text>
         <!-- Periodic diagonal specular crystal sheen clipped cleanly to exact glyph outlines -->
-        <text x="64" y="222" class="big" fill="url(#iceSheenGrad)">Write the code. Change the world.</text>
+        <text x="64" y="222" class="big" fill="url(#iceSheenGrad)">Start from nothing to build something.</text>
       </g>
 
       <!-- 3) Travelling Freeze-Front Shimmer Beam (5.0s -> 7.8s) -->
@@ -740,11 +740,11 @@
       </g>
 
       <!-- Terminal Cursor: warm blink -> frozen ice block with mini icicle -->
-      <rect class="cursor-warm" x="664" y="197" width="14" height="29" rx="1.5" fill="#e6edf3"/>
+      <rect class="cursor-warm" x="664" y="199" width="13" height="26" rx="1.5" fill="#e6edf3"/>
       <g class="cursor-ice">
-        <rect x="664" y="197" width="14" height="29" rx="1.5" fill="url(#mottoIce)" stroke="#e0f7ff" stroke-width="0.8"/>
-        <rect x="665" y="198" width="12" height="5" rx="1" fill="#ffffff" fill-opacity="0.58"/>
-        <g transform="translate(671, 226)">
+        <rect x="664" y="199" width="13" height="26" rx="1.5" fill="url(#mottoIce)" stroke="#e0f7ff" stroke-width="0.8"/>
+        <rect x="665" y="200" width="11" height="4.5" rx="1" fill="#ffffff" fill-opacity="0.58"/>
+        <g transform="translate(670.5, 225)">
           <g class="icicle-grow" style="animation-delay:7.75s;animation-duration:0.75s">
             <path d="M-2.4 0 L0 12 L2.4 0 Z" fill="url(#icicleBody)" stroke="#e0f7ff" stroke-opacity="0.55" stroke-width="0.4"/>
           </g>
