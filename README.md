@@ -39,9 +39,10 @@
 </p>
 
 <details>
-<summary>🛠️ More open-source developer tools — job-partner-kit, CaffeineKinetics, DeskStandKit</summary>
+<summary>🛠️ More open-source developer tools — AgentOrg, job-partner-kit, CaffeineKinetics, DeskStandKit</summary>
 <br>
 
+- [**AgentOrg**](https://github.com/LeiZiKang/AgentOrg) — Gemini manages product decisions, Codex owns engineering. Try the [review exercise](https://leizikang.github.io/AgentOrg/#exercise) · [EN](https://levi-blog.pages.dev/blog/why-gemini-manages-codex-builds-en/) · [中文](https://levi-blog.pages.dev/blog/why-gemini-manages-codex-builds/) · [FR](https://levi-blog.pages.dev/blog/why-gemini-manages-codex-builds-fr/) · [ES](https://levi-blog.pages.dev/blog/why-gemini-manages-codex-builds-es/)
 - [**job-partner-kit**](https://github.com/LeiZiKang/job-partner-kit) — open-source 5-layer blueprint & zero-dependency Python CLI skeleton for building an automated job-search Agent Flow · [Website](https://leizikang.github.io/job-partner-kit/)
 - [**CaffeineKinetics**](https://github.com/LeiZiKang/CaffeineKinetics) — zero-dependency Swift 6.2 one-compartment Bateman caffeine absorption & half-life elimination library (v1.1.0, MIT) with single-point Digital Crown scrubber snapshots & bilingual interactive playground · [Playground](https://leizikang.github.io/CaffeineKinetics/)
 - [**DeskStandKit**](https://github.com/LeiZiKang/DeskStandKit) — zero-dependency SwiftUI StandBy & OLED Desk Mode container for iPhone & foldable iPhone Duo (v1.1.2, MIT) with dual-side landscape, hinge Tent/Tabletop detection, occlusion avoidance & pixel-drift · [Playground](https://leizikang.github.io/DeskStandKit/)
@@ -115,8 +116,11 @@ Production problems from commercial work, and how I fixed them.
 </p>
 
 <details>
-<summary>📚 8 more engineering write-ups (macOS &amp; AI · Backend · iOS) — click to expand (or <a href="https://levi-blog.pages.dev/">read all 12 on Blog ↗</a>)</summary>
+<summary>📚 9 more engineering write-ups (macOS &amp; AI · Backend · iOS) — click to expand (or <a href="https://levi-blog.pages.dev/">read all 13 on Blog ↗</a>)</summary>
 <br>
+<p align="center">
+<a href="https://levi-blog.pages.dev/blog/why-gemini-manages-codex-builds-en/" title="Why I put Gemini in charge and won't let it tell Codex how to code — A caffeine chart, two independent reviews and the boundary between product and engineering"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/post-list-why-i-put-gemini-in-charge-and-won-t-let-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/post-list-why-i-put-gemini-in-charge-and-won-t-let-light.svg"><img src="assets/cards/post-list-why-i-put-gemini-in-charge-and-won-t-let-dark.svg" width="812" alt="Why I put Gemini in charge and won't let it tell Codex how to code"></picture></a>
+</p>
 <p align="center">
 <a href="https://levi-blog.pages.dev/blog/local-interview-recorder-ai-review-en/" title="Why I Built a Local Dual-Track Mac Recorder for Reviewing Technical Interviews with AI Agents — ScreenCaptureKit + AVAssetWriter dual-track .mp4/.m4a, stealth Metal capsule, and 1-click CLI + Agent Skill"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/post-list-why-i-built-a-local-dual-track-mac-recor-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/post-list-why-i-built-a-local-dual-track-mac-recor-light.svg"><img src="assets/cards/post-list-why-i-built-a-local-dual-track-mac-recor-dark.svg" width="812" alt="Why I Built a Local Dual-Track Mac Recorder for Reviewing Technical Interviews with AI Agents"></picture></a>
 </p>
