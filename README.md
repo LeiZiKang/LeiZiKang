@@ -43,8 +43,8 @@
 <br>
 
 - [**job-partner-kit**](https://github.com/LeiZiKang/job-partner-kit) — open-source 5-layer blueprint & zero-dependency Python CLI skeleton for building an automated job-search Agent Flow · [Website](https://leizikang.github.io/job-partner-kit/)
-- [**CaffeineKinetics**](https://github.com/LeiZiKang/CaffeineKinetics) — zero-dependency Swift 6.2 one-compartment Bateman caffeine absorption & half-life elimination library (v1.0.0, MIT) with single-point Digital Crown scrubber snapshots & bilingual interactive playground · [Playground](https://leizikang.github.io/CaffeineKinetics/)
-- [**DeskStandKit**](https://github.com/LeiZiKang/DeskStandKit) — zero-dependency SwiftUI StandBy & OLED Desk Mode container for iPhone & foldable iPhone Duo (v1.0.0, MIT) with dual-side landscape, hinge Tent/Tabletop detection, occlusion avoidance & pixel-drift · [Playground](https://leizikang.github.io/DeskStandKit/)
+- [**CaffeineKinetics**](https://github.com/LeiZiKang/CaffeineKinetics) — zero-dependency Swift 6.2 one-compartment Bateman caffeine absorption & half-life elimination library (v1.1.0, MIT) with single-point Digital Crown scrubber snapshots & bilingual interactive playground · [Playground](https://leizikang.github.io/CaffeineKinetics/)
+- [**DeskStandKit**](https://github.com/LeiZiKang/DeskStandKit) — zero-dependency SwiftUI StandBy & OLED Desk Mode container for iPhone & foldable iPhone Duo (v1.1.2, MIT) with dual-side landscape, hinge Tent/Tabletop detection, occlusion avoidance & pixel-drift · [Playground](https://leizikang.github.io/DeskStandKit/)
 
 </details>
 <!-- OSS:END -->
